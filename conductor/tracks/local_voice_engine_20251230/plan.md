@@ -6,7 +6,7 @@ This track focuses on creating a robust Python "Bridge" to communicate with the 
 
 ## Phase 1: Environment & Bridge Scaffolding
 
-- [~] Task: Create a new directory `eve-voice-bridge` for the project.
+- [x] Task: Create a new directory `eve-voice-bridge` for the project. (73ab237)
 - [ ] Task: Initialize a new virtual environment and a `requirements.txt` file.
 - [ ] Task: Add necessary libraries to `requirements.txt`, such as `httpx` for making HTTP requests and `sounddevice` for audio playback. Install dependencies.
 - [ ] Task: Create the main Python script `bridge.py`.
