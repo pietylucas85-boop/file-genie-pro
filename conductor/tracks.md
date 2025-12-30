@@ -4,5 +4,5 @@ This file tracks all major tracks for the project. Each track has its own detail
 
 ---
 
-## [ ] Track: Local Voice Engine (Pinokio Integration)
+## [~] Track: Local Voice Engine (Pinokio Integration)
 *Link: [./conductor/tracks/local_voice_engine_20251230/](./conductor/tracks/local_voice_engine_20251230/)*
