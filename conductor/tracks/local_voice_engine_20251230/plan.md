@@ -4,7 +4,7 @@ This track focuses on creating a robust Python "Bridge" to communicate with the 
 
 ---
 
-## Phase 1: Environment & Bridge Scaffolding
+## Phase 1: Environment & Bridge Scaffolding [checkpoint: 368c707]
 
 - [x] Task: Create a new directory `eve-voice-bridge` for the project. (73ab237)
 - [x] Task: Initialize a new virtual environment and a `requirements.txt` file. (bb7fdc3)
