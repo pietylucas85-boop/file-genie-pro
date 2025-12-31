@@ -8,7 +8,7 @@ This track focuses on creating a robust Python "Bridge" to communicate with the 
 
 - [x] Task: Create a new directory `eve-voice-bridge` for the project. (73ab237)
 - [x] Task: Initialize a new virtual environment and a `requirements.txt` file. (bb7fdc3)
-- [ ] Task: Add necessary libraries to `requirements.txt`, such as `httpx` for making HTTP requests and `sounddevice` for audio playback. Install dependencies.
+- [x] Task: Add necessary libraries to `requirements.txt`, such as `httpx` for making HTTP requests and `sounddevice` for audio playback. Install dependencies. (a38af20)
 - [ ] Task: Create the main Python script `bridge.py`.
 
 ## Phase 2: TTS Bridge Implementation (Text -> Audio)
