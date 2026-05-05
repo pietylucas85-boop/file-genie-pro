@@ -1,5 +1,7 @@
 httpx
 sounddevice
 numpy
+pyttsx3
+faster-whisper
 pytest
 pytest-mock

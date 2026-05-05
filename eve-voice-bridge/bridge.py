@@ -9,6 +9,7 @@ from io import BytesIO
 import httpx
 import sounddevice as sd
 import numpy as np
+import pyttsx3
 from typing import Optional
 
 
@@ -115,30 +116,65 @@ class AudioPlayer:
         sd.play(audio_array, samplerate=rate, blocking=True)
 
 
+class TTSLocal:
+    """Handles text-to-speech using pyttsx3 (local, no network dependency)."""
+
+    def __init__(self, rate: int = 150):
+        self.engine = pyttsx3.init()
+        self.engine.setProperty("rate", rate)
+
+    def speak(self, text: str, blocking: bool = True):
+        """
+        Synthesize and speak text.
+
+        Args:
+            text: Text to speak
+            blocking: Wait for speech to finish before returning
+        """
+        self.engine.say(text)
+        if blocking:
+            self.engine.runAndWait()
+        else:
+            self.engine.startLoop(False)
+            self.engine.iterate()
+            self.engine.endLoop()
+
+    def set_rate(self, rate: int):
+        """Set speech rate (words per minute)."""
+        self.engine.setProperty("rate", rate)
+
+    def set_volume(self, volume: float):
+        """Set volume (0.0 to 1.0)."""
+        self.engine.setProperty("volume", volume)
+
+    def close(self):
+        """Stop the engine."""
+        try:
+            self.engine.stop()
+        except:
+            pass
+
+
 def main():
     """Example usage of the voice bridge."""
     config = VoiceBridgeConfig()
     print(f"Voice Bridge configured:")
     print(f"  Pinokio: {config.pinokio_host}:{config.pinokio_port}")
-    print(f"  TTS Endpoint: {config.tts_endpoint}")
-    print(f"  STT Endpoint: {config.stt_endpoint}")
+    print(f"  Sample Rate: {config.sample_rate}")
 
-    # Example: synthesize and play text
-    tts = TTSBridge(config)
-    player = AudioPlayer(sample_rate=config.sample_rate)
+    # Use local TTS
+    tts_local = TTSLocal()
 
     try:
-        print("\nSynthesizing: 'Hello, this is a test.'")
-        audio_data = tts.synthesize("Hello, this is a test.")
-        print(f"Received {len(audio_data)} bytes of audio")
-
-        print("Playing audio...")
-        player.play_wav(audio_data)
-        print("Done!")
+        print("\n🔊 Testing local TTS:")
+        text = "Hello, this is a test of the voice bridge."
+        print(f"Speaking: '{text}'")
+        tts_local.speak(text)
+        print("✓ Done!")
     except Exception as e:
         print(f"Error: {e}")
     finally:
-        tts.close()
+        tts_local.close()
 
 
 if __name__ == "__main__":
