@@ -19,11 +19,11 @@ This track focuses on creating a robust Python "Bridge" to communicate with the 
 - [x] Task: Add configuration for the port number, reading from an environment variable or a config file to easily change the target port. (bbcb1ea)
 - [x] Task: Write tests to verify that sending text to the bridge results in playable audio. (bbcb1ea)
 
-## Phase 3: STT Integration (Audio -> Text)
+## Phase 3: STT Integration (Audio -> Text) [checkpoint: fd9482b]
 
-- [ ] Task: Develop a service (`stt_service.py`) that uses `faster-whisper` to transcribe audio from the microphone.
-- [ ] Task: Create a function in the STT service to stream the transcribed text to the main application.
-- [ ] Task: Write tests to verify the STT service correctly transcribes spoken words.
+- [x] Task: Develop a service (`stt_service.py`) that uses `faster-whisper` to transcribe audio from the microphone. (fd9482b)
+- [x] Task: Create a function in the STT service to stream the transcribed text to the main application. (fd9482b)
+- [x] Task: Write tests to verify the STT service correctly transcribes spoken words. (fd9482b)
 
 ## Phase 4: Full Voice Loop Integration
 
