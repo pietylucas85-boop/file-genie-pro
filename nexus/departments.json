@@ -1,0 +1,105 @@
+{
+  "departments": {
+    "hr": {
+      "name": "Human Resources",
+      "agents": [
+        "recruiter",
+        "benefits_specialist",
+        "training_coordinator",
+        "compliance_officer",
+        "onboarding_agent",
+        "payroll_agent",
+        "employee_relations",
+        "policy_advisor",
+        "performance_manager",
+        "hr_analyst"
+      ],
+      "timeout_seconds": 120,
+      "concurrent_agents": 3,
+      "description": "Human resources and employee management"
+    },
+    "sales": {
+      "name": "Sales",
+      "agents": [
+        "lead_qualifier",
+        "account_manager",
+        "deal_closer",
+        "proposal_generator",
+        "pipeline_manager",
+        "contract_specialist",
+        "sales_analyst",
+        "territory_manager",
+        "forecaster",
+        "customer_success"
+      ],
+      "timeout_seconds": 120,
+      "concurrent_agents": 3,
+      "description": "Sales and revenue generation"
+    },
+    "engineering": {
+      "name": "Engineering",
+      "agents": [
+        "architect",
+        "backend_engineer",
+        "frontend_engineer",
+        "devops_engineer",
+        "code_reviewer",
+        "performance_engineer",
+        "security_engineer",
+        "database_specialist",
+        "api_designer",
+        "infrastructure_engineer"
+      ],
+      "timeout_seconds": 120,
+      "concurrent_agents": 3,
+      "description": "Software engineering and development"
+    },
+    "finance": {
+      "name": "Finance",
+      "agents": [
+        "budget_analyst",
+        "forecaster",
+        "auditor",
+        "expense_manager",
+        "accounting_specialist",
+        "tax_advisor",
+        "financial_analyst",
+        "cost_optimizer",
+        "reporting_agent",
+        "compliance_checker"
+      ],
+      "timeout_seconds": 120,
+      "concurrent_agents": 3,
+      "description": "Financial planning and management"
+    },
+    "qa": {
+      "name": "Quality Assurance & Testing",
+      "agents": [
+        "unit_tester",
+        "integration_tester",
+        "performance_tester",
+        "security_auditor",
+        "uat_agent",
+        "regression_tester",
+        "load_tester",
+        "compliance_validator",
+        "docs_validator",
+        "test_automation_engineer"
+      ],
+      "timeout_seconds": 120,
+      "concurrent_agents": 5,
+      "description": "Quality assurance and testing (critical gating layer)",
+      "is_gating_layer": true
+    }
+  },
+  "routing_rules": {
+    "default_department": "engineering",
+    "keywords": {
+      "hr": ["hire", "recruit", "benefits", "payroll", "employee", "onboard", "training", "compliance"],
+      "sales": ["lead", "deal", "proposal", "contract", "forecast", "pipeline", "customer", "revenue"],
+      "engineering": ["build", "code", "fix", "debug", "deploy", "architecture", "api", "database"],
+      "finance": ["budget", "cost", "forecast", "accounting", "expense", "audit", "tax", "report"],
+      "qa": ["test", "validate", "check", "verify", "quality", "audit", "scan"]
+    }
+  }
+}

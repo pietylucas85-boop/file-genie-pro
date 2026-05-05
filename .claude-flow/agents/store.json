@@ -1,0 +1,18 @@
+{
+  "agents": {
+    "agent-1778023844609-j7juew": {
+      "agentId": "agent-1778023844609-j7juew",
+      "agentType": "coder",
+      "status": "idle",
+      "health": 1,
+      "taskCount": 0,
+      "config": {
+        "provider": "anthropic"
+      },
+      "createdAt": "2026-05-05T23:30:44.609Z",
+      "model": "sonnet",
+      "modelRoutedBy": "default"
+    }
+  },
+  "version": "3.0.0"
+}

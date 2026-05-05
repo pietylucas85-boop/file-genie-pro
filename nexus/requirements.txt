@@ -1,0 +1,9 @@
+# EVE Nexus Core Requirements (Phase 1)
+# No external dependencies needed for Phase 1
+# Uses Python standard library only
+
+# Future additions (Phase 2+):
+# ruflo>=1.0.0  # Agent orchestration
+# opentelemetry-api>=1.20.0  # Observability tracing
+# opentelemetry-sdk>=1.20.0
+# pydantic>=2.0.0  # Data validation
