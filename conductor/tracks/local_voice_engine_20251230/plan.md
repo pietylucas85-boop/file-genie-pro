@@ -11,13 +11,13 @@ This track focuses on creating a robust Python "Bridge" to communicate with the 
 - [x] Task: Add necessary libraries to `requirements.txt`, such as `httpx` for making HTTP requests and `sounddevice` for audio playback. Install dependencies. (a38af20)
 - [x] Task: Create the main Python script `bridge.py`. (d4a3522)
 
-## Phase 2: TTS Bridge Implementation (Text -> Audio)
+## Phase 2: TTS Bridge Implementation (Text -> Audio) [checkpoint: bbcb1ea]
 
-- [ ] Task: In `bridge.py`, implement a function to send a POST request to the Pinokio server's Echo Forge Pro endpoint (e.g., `http://localhost:4200/tts`). This function will send the text to be synthesized.
-- [ ] Task: Implement logic to receive the audio data (e.g., as a WAV file or base64 string) from the response.
-- [ ] Task: Implement a function to play the received audio data using the `sounddevice` library.
-- [ ] Task: Add configuration for the port number, reading from an environment variable or a config file to easily change the target port.
-- [ ] Task: Write tests to verify that sending text to the bridge results in playable audio.
+- [x] Task: In `bridge.py`, implement a function to send a POST request to the Pinokio server's Echo Forge Pro endpoint (e.g., `http://localhost:4200/tts`). This function will send the text to be synthesized. (bbcb1ea)
+- [x] Task: Implement logic to receive the audio data (e.g., as a WAV file or base64 string) from the response. (bbcb1ea)
+- [x] Task: Implement a function to play the received audio data using the `sounddevice` library. (bbcb1ea)
+- [x] Task: Add configuration for the port number, reading from an environment variable or a config file to easily change the target port. (bbcb1ea)
+- [x] Task: Write tests to verify that sending text to the bridge results in playable audio. (bbcb1ea)
 
 ## Phase 3: STT Integration (Audio -> Text)
 
