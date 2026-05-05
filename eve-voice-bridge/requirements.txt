@@ -1,2 +1,5 @@
 httpx
 sounddevice
+numpy
+pytest
+pytest-mock
