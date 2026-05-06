@@ -9,8 +9,8 @@ from pathlib import Path
 from datetime import datetime
 from typing import Optional
 
-from tracer import Tracer
-from escalation_dashboard import EscalationDashboard
+from .tracer import Tracer
+from .escalation_dashboard import EscalationDashboard
 
 
 class NEXUSMonitor:

@@ -1,0 +1,68 @@
+{
+  "trace_id": "1ecbd1a6-d19",
+  "spans": [
+    {
+      "span_id": "48f84ef4",
+      "trace_id": "1ecbd1a6-d19",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778025701.725302,
+      "end_time": 1778025701.725302,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Finance, Forecast Q3 budget",
+        "task_id": "f8e8ab74-be28-4040-8f12-ed492c4da115",
+        "target_department": "sales"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "352f8b52",
+      "trace_id": "1ecbd1a6-d19",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778025701.725302,
+      "end_time": 1778025701.8323164,
+      "duration_ms": 107.01441764831543,
+      "attributes": {
+        "target_department": "sales",
+        "timeout_seconds": 120,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "lead_qualifier",
+          "account_mgr",
+          "deal_closer"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "030a7fe2",
+      "trace_id": "1ecbd1a6-d19",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778025701.8323164,
+      "end_time": 1778025701.8323164,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "cca12e42",
+      "trace_id": "1ecbd1a6-d19",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778025701.8323164,
+      "end_time": 1778025701.8323164,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:01:41.832316"
+}

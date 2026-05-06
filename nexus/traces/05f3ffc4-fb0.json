@@ -1,0 +1,68 @@
+{
+  "trace_id": "05f3ffc4-fb0",
+  "spans": [
+    {
+      "span_id": "e43bfa58",
+      "trace_id": "05f3ffc4-fb0",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778025701.5085328,
+      "end_time": 1778025701.5085328,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Sales, Generate a proposal for the Acme account",
+        "task_id": "9cda3631-5e76-4f19-875b-ad02bb07faf5",
+        "target_department": "sales"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "30766db5",
+      "trace_id": "05f3ffc4-fb0",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778025701.5085328,
+      "end_time": 1778025701.6154368,
+      "duration_ms": 106.9040298461914,
+      "attributes": {
+        "target_department": "sales",
+        "timeout_seconds": 120,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "lead_qualifier",
+          "account_mgr",
+          "deal_closer"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "890e2365",
+      "trace_id": "05f3ffc4-fb0",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778025701.6154368,
+      "end_time": 1778025701.6154368,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "4a189914",
+      "trace_id": "05f3ffc4-fb0",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778025701.6154368,
+      "end_time": 1778025701.6154368,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:01:41.615436"
+}

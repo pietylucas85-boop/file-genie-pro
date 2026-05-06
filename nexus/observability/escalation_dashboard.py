@@ -39,7 +39,7 @@ class EscalationDashboard:
         self.dashboard_dir = Path(dashboard_dir)
         self.dashboard_dir.mkdir(exist_ok=True)
         self.escalated_tasks: Dict[str, EscalatedTask] = {}
-        self.load_escalations()
+        self._load_escalations_from_disk()
 
     def add_escalation(
         self,
@@ -234,25 +234,28 @@ class EscalationDashboard:
                 "resolved_at": task.resolved_at
             }, f, indent=2)
 
-    def load_escalations(self):
+    def _load_escalations_from_disk(self):
         """Load escalations from disk."""
         for task_file in self.dashboard_dir.glob("*.json"):
-            with open(task_file, 'r') as f:
-                data = json.load(f)
-                task = EscalatedTask(
-                    task_id=data["task_id"],
-                    voice_command=data["voice_command"],
-                    target_department=data["target_department"],
-                    escalation_reason=data["escalation_reason"],
-                    timestamp=data["timestamp"],
-                    elapsed_seconds=data["elapsed_seconds"],
-                    iterations=data["iterations"],
-                    cost_spent=data["cost_spent"],
-                    error_message=data["error_message"],
-                    state_at_escalation=data["state_at_escalation"],
-                    recommended_action=data["recommended_action"],
-                    human_assigned_to=data.get("human_assigned_to"),
-                    resolution=data.get("resolution"),
-                    resolved_at=data.get("resolved_at")
-                )
-                self.escalated_tasks[task.task_id] = task
+            try:
+                with open(task_file, 'r') as f:
+                    data = json.load(f)
+                    task = EscalatedTask(
+                        task_id=data["task_id"],
+                        voice_command=data["voice_command"],
+                        target_department=data["target_department"],
+                        escalation_reason=data["escalation_reason"],
+                        timestamp=data["timestamp"],
+                        elapsed_seconds=data["elapsed_seconds"],
+                        iterations=data["iterations"],
+                        cost_spent=data["cost_spent"],
+                        error_message=data["error_message"],
+                        state_at_escalation=data["state_at_escalation"],
+                        recommended_action=data["recommended_action"],
+                        human_assigned_to=data.get("human_assigned_to"),
+                        resolution=data.get("resolution"),
+                        resolved_at=data.get("resolved_at")
+                    )
+                    self.escalated_tasks[task.task_id] = task
+            except Exception as e:
+                pass

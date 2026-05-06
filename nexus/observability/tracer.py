@@ -78,6 +78,7 @@ class Tracer:
         self.traces: Dict[str, List[TraceSpan]] = {}
         self.current_span_stack: List[TraceSpan] = []
         self.lock = threading.RLock()
+        self._load_traces_from_disk()
 
     def start_trace(self, trace_id: str) -> str:
         """Start a new trace."""
@@ -169,6 +170,34 @@ class Tracer:
         """List all traces."""
         with self.lock:
             return list(self.traces.keys())
+
+    def _load_traces_from_disk(self):
+        """Load existing traces from disk."""
+        with self.lock:
+            for trace_file in self.trace_dir.glob("*.json"):
+                try:
+                    with open(trace_file, 'r') as f:
+                        trace_data = json.load(f)
+                        trace_id = trace_data.get("trace_id")
+                        if trace_id:
+                            spans = []
+                            for span_data in trace_data.get("spans", []):
+                                span = TraceSpan(
+                                    span_id=span_data["span_id"],
+                                    trace_id=span_data["trace_id"],
+                                    parent_span_id=span_data.get("parent_span_id"),
+                                    operation_name=span_data["operation_name"],
+                                    start_time=span_data["start_time"],
+                                    end_time=span_data.get("end_time"),
+                                    duration_ms=span_data.get("duration_ms"),
+                                    attributes=span_data.get("attributes", {}),
+                                    events=span_data.get("events", []),
+                                    status=span_data.get("status", "UNSET")
+                                )
+                                spans.append(span)
+                            self.traces[trace_id] = spans
+                except Exception as e:
+                    pass
 
 
 class ContextManager:
