@@ -5,8 +5,8 @@ CLI for workflow and task queue management.
 import sys
 import argparse
 from typing import Optional
-from workflow import WorkflowOrchestrator, WorkflowTask, Workflow
-from task_queue import TaskQueue, QueuePriority
+from .workflow import WorkflowOrchestrator, WorkflowTask, Workflow
+from .task_queue import TaskQueue, QueuePriority
 
 
 def create_workflow_cmd(args):
