@@ -1,0 +1,375 @@
+================================================================================
+DRIVE OPTIMIZER PRO - TROUBLESHOOTING & FAQ
+Version 1.0.0
+================================================================================
+
+FREQUENTLY ASKED QUESTIONS
+==========================
+
+GENERAL QUESTIONS
+
+Q1: Is Drive Optimizer Pro safe to use?
+A: Yes. Drive Optimizer Pro includes multiple layers of safety:
+   • System file protection (Windows, Program Files, etc.)
+   • Pre-flight validation checks
+   • Backup requirement before optimization
+   • Safety scoring (0.8+ required for execution)
+   • Real-time error detection
+   • Comprehensive logging of all operations
+   • Recovery support via backups
+
+Q2: What file types can it optimize?
+A: Drive Optimizer Pro can optimize any file type:
+   • Documents (Office, PDF, etc.)
+   • Media files (images, videos, audio)
+   • Archives (ZIP, RAR, 7Z, etc.)
+   • Executables and DLLs
+   • System files (protected from modification)
+   • Custom file types
+
+   Note: Files actively in use are skipped with warnings.
+
+Q3: What drives can it analyze?
+A: Currently supports:
+   ✓ Local NTFS drives (C, D, E, F, G, H, I, J drives)
+   ✓ External USB drives
+   ✓ SD cards (if assigned drive letter)
+   ✗ Network drives (SMB/NFS)
+   ✗ Cloud storage (OneDrive, Google Drive - analyzed only)
+
+Q4: How much space will I free?
+A: Results vary widely based on your files:
+   • Average user: 10-25% of analyzed drive size
+   • Heavy duplicates: up to 50%
+   • Well-organized user: 5-15%
+   • Download folder: up to 70%
+
+   Example: 1TB drive with good organization might free 100-200GB
+
+Q5: Can I cancel during optimization?
+A: Yes, safely:
+   • Click "Cancel" button in progress dialog
+   • Current operation completes
+   • Already-moved files remain moved
+   • Incomplete operations are rolled back
+   • You can resume later if needed
+
+Q6: How long does optimization take?
+A: Varies by drive size and system speed:
+
+   ANALYSIS TIME:
+     1 TB drive:      5-10 minutes
+     5 TB drive:      30-60 minutes
+     10 TB drive:     2-3 hours
+     50 TB drive:     8-12 hours
+
+   OPTIMIZATION TIME:
+     Depends on plan size (50-200GB typically takes 1-3 hours)
+     Actual speed depends on system speed and disk type
+
+   Tips for faster analysis:
+   • Use SSD for installed application
+   • Close other applications
+   • Disable antivirus temporarily
+   • Run during low-usage hours
+
+INSTALLATION & SETUP ISSUES
+
+Q7: "Windows Protected Your PC" - What should I do?
+A: This is a SmartScreen warning for new applications:
+   1. Click "More info"
+   2. Click "Run anyway"
+   3. The application is digitally signed and safe
+   4. Windows will remember this choice
+
+Q8: Installation fails with "Administrator privileges required"
+A: Run the installer as administrator:
+   1. Right-click the MSI/EXE file
+   2. Select "Run as administrator"
+   3. Confirm the UAC dialog
+   4. Proceed with installation
+
+Q9: Can I install on Windows 7 or 8?
+A: No, Windows 10 or 11 is required:
+   • Windows 7 reached end-of-life in 2020
+   • Windows 8/8.1 reached end-of-life in 2016
+   • Drive Optimizer Pro requires modern APIs
+   • Please upgrade to Windows 10 or 11
+
+Q10: Installation completes but app won't start
+A: Try these solutions:
+   1. Restart your computer
+   2. Run application as administrator (once)
+   3. Check %APPDATA%\DriveOptimizer\error.log for details
+   4. Uninstall and reinstall using portable version
+   5. Contact support with error.log contents
+
+OPERATION & USAGE ISSUES
+
+Q11: Why do some files appear as "locked"?
+A: Files are locked when:
+   • Open in another application (Word, Excel, etc.)
+   • Active system files in use (Windows, drivers)
+   • Loaded in memory (active programs)
+   • Temporary files created by running processes
+
+   Solution:
+   • Close associated applications
+   • Reboot to release system-held locks
+   • Retry optimization after reboot
+
+Q12: "Insufficient backup space" - What now?
+A: You need at least 5GB of free space on backup drive:
+   1. Check backup drive: Properties > Storage
+   2. If low on space:
+      • Delete unnecessary files from backup drive
+      • Change backup location to another drive
+      • Use external/USB drive as backup
+   3. Ensure backup drive is writable
+   4. Retry optimization
+
+Q13: Why is my analysis taking so long?
+A: Possible reasons:
+   • Large drive size (100GB+ per hour is normal)
+   • Slow disk (7200 RPM HDD vs SSD)
+   • Fragmented disk (defragment first)
+   • Antivirus scanning simultaneously
+   • Network connection slow (for network drives)
+
+   Solutions:
+   • Close other applications
+   • Disable real-time antivirus temporarily
+   • Defragment drives first (Tools > Optimize Drives)
+   • Run overnight for large drives
+   • Check Task Manager for high disk usage
+
+Q14: My antivirus is blocking the application
+A: Drive Optimizer Pro needs file system access:
+   1. Add to antivirus whitelist:
+      • File: C:\Program Files\Drive Optimizer Pro\drive-optimizer-pro.exe
+      • Folder: C:\Program Files\Drive Optimizer Pro\
+   2. Or temporarily disable real-time scanning during optimization
+   3. Re-enable after completion
+
+   Common antivirus whitelisting:
+   • Windows Defender: Settings > Virus & threat protection
+   • Norton: Settings > Firewall
+   • McAfee: Firewall > Add Exceptions
+   • Kaspersky: Protection > Settings > Exclusions
+   • Bitdefender: Advanced > Exclusions
+
+Q15: "Safety score is below 0.8" - Can I proceed anyway?
+A: Safety score must be >= 0.8 to prevent accidents:
+   • 1.0 = Very safe (no violations)
+   • 0.8 = Safe (minor warnings)
+   • 0.5 = Risky (serious concerns)
+   • < 0.5 = Unsafe (blocked automatically)
+
+   If score is low:
+   1. Review the warnings/violations in the plan
+   2. Remove items from the plan (uncheck in review)
+   3. Increase the safety setting (Settings > Safety Level)
+   4. Ensure backup drive has adequate space
+   5. Rerun plan generation
+
+PERFORMANCE & SPEED ISSUES
+
+Q16: Optimization is very slow - what can I do?
+A: Optimization speed depends on several factors:
+
+   Check these first:
+   1. CPU usage: Is another application using CPU?
+      Solution: Close other applications
+   2. Disk usage: Is antivirus scanning?
+      Solution: Disable antivirus temporarily
+   3. Disk type: Are you using an HDD?
+      Solution: Upgrade to SSD if possible
+   4. Network: Are you using network drives?
+      Solution: Only optimize local drives
+
+   Optimization speeds:
+   • SSD: 100-500 MB/sec (10-50 GB/hour)
+   • SATA HDD: 50-150 MB/sec (5-15 GB/hour)
+   • USB: 30-100 MB/sec (3-10 GB/hour)
+
+Q17: The application is using too much memory
+A: This is unusual unless analyzing very large drives:
+   1. Check Task Manager > Performance tab
+   2. If Drive Optimizer is using 50%+ of RAM:
+      • Large drive analysis (50TB+)
+      • Memory leak (report to support)
+      • Other applications using RAM
+
+   Solutions:
+   1. Close other applications
+   2. Reduce drive analysis scope (fewer drives)
+   3. Increase virtual memory (Page File)
+   4. Restart application and retry
+
+Q18: "Out of memory" error during analysis
+A: This occurs on machines with very limited RAM:
+   1. Close all other applications
+   2. Disable browser tabs (if open)
+   3. Reduce drive selection (analyze one drive at a time)
+   4. Consider:
+      • Upgrading to 8GB RAM
+      • Running analysis on a different machine
+      • Using smaller drives only
+
+BACKUP & RECOVERY
+
+Q19: What is the backup for?
+A: The backup enables safe recovery:
+   • Moves can be reversed (restore from backup)
+   • Deletions cannot be recovered from backup (files deleted permanently)
+   • Backup kept for 30 days automatically
+   • You can extend retention or delete backup manually
+
+   Backup location: User-configured (H:\ drive by default)
+   Backup size: Typical 5-20% of optimized space
+
+Q20: How do I restore from backup?
+A: If something goes wrong:
+   1. Navigate to backup location (H:\DriveOptimizer\Backups)
+   2. Find dated backup folder (e.g., 2026-05-05_14-30-00)
+   3. Copy files back to original location (optional - we can help)
+   4. Or contact support for guided restoration
+
+   Note: We recommend keeping backup for 30 days after optimization.
+
+Q21: Can I delete backup files to save space?
+A: Yes, but consider the risks:
+   1. Backups can be deleted after 30 days safely
+   2. Delete during optimization at your own risk
+   3. Keep backup if optimization failed
+   4. Before deleting, verify optimization completed successfully
+
+   To delete backup:
+   1. Open File Explorer
+   2. Navigate to backup location
+   3. Delete the backup folder (not the Backups folder itself)
+   4. Confirm deletion
+
+ERRORS & TROUBLESHOOTING
+
+Q22: "The specified service does not exist" error
+A: Usually occurs during first run:
+   1. Right-click application shortcut
+   2. Select "Run as administrator"
+   3. Windows may show permission dialog
+   4. Click "Yes" to proceed
+   5. Application should start normally
+
+Q23: "Insufficient disk space for backup" error
+A: Your backup drive doesn't have enough free space:
+   1. Check backup drive free space
+   2. Need: 10-30% of total file size to move
+   3. Solutions:
+      • Delete files on backup drive
+      • Use different backup drive
+      • Use external USB/external drive
+   4. Go to Settings > Backup Configuration
+   5. Change backup path
+   6. Retry optimization
+
+Q24: "Cannot access file" or "Permission denied" errors
+A: Some files cannot be accessed:
+   1. These files are skipped (with warnings)
+   2. Common causes:
+      • File open in another program
+      • System file in use
+      • Insufficient permissions
+      • File on network drive
+
+   Solutions:
+   1. Close programs using the file
+   2. Reboot and try again
+   3. Run Drive Optimizer as administrator
+   4. Check NTFS permissions
+
+Q25: "Invalid drive letter" error during analysis
+A: The specified drive doesn't exist or isn't accessible:
+   1. Verify drive exists: File Explorer or Disk Management
+   2. Ensure drive is online and accessible
+   3. For external drives: check if connected
+   4. For network drives: check connection
+   5. Remove invalid drives from analysis
+   6. Retry with valid drives only
+
+ERROR LOGS
+
+Q26: Where can I find error logs?
+A: Error logs are in: %APPDATA%\DriveOptimizer\
+
+   Location in Windows:
+   • Press Windows + R
+   • Type: %APPDATA%
+   • Navigate to DriveOptimizer folder
+
+   Files:
+   • error.log: Errors only
+   • combined.log: All events
+   • analysis_[sessionId].json: Analysis results
+   • plan_[sessionId].json: Optimization plans
+
+Q27: How do I report a bug?
+A: Include these details when reporting:
+   1. Error message (exact text)
+   2. Steps to reproduce
+   3. System information (OS, RAM, CPU)
+   4. Error.log file contents
+   5. Description of what you were doing
+
+   Send to: support@eve-systems.com
+
+ADVANCED TROUBLESHOOTING
+
+Q28: How do I reset all settings to defaults?
+A: To reset to defaults:
+   1. Close Drive Optimizer Pro
+   2. Delete: %APPDATA%\DriveOptimizer\config.json
+   3. Relaunch application
+   4. First-time setup will run again
+   5. Reconfigure preferences
+
+Q29: Can I run multiple instances?
+A: No, only one instance can run at a time:
+   • Second launch will focus existing window
+   • Design prevents conflicts and safety issues
+
+Q30: How do I get more detailed logging?
+A: Change logging level in settings:
+   1. Settings > Debug Options (if visible)
+   2. Set Log Level to "Debug"
+   3. Run your operation
+   4. Check combined.log for detailed output
+   5. Note: Debug logging may be slower
+
+CONTACT SUPPORT
+===============
+
+If you can't find an answer above:
+
+Email Support:
+  Email: support@eve-systems.com
+  Response time: Within 24 hours
+
+Online Support:
+  Website: https://eve-systems.com/support
+  Ticket system available
+
+Self-Service:
+  Knowledge base: https://eve-systems.com/kb
+  Video tutorials: https://eve-systems.com/videos
+  Community forum: https://community.eve-systems.com
+
+When Contacting Support:
+  1. Include error message verbatim
+  2. Attach error.log from %APPDATA%\DriveOptimizer\
+  3. Describe exact steps to reproduce
+  4. List your system specifications
+  5. Mention what you've already tried
+
+================================================================================
+Still Have Questions? Visit https://eve-systems.com/support
+================================================================================

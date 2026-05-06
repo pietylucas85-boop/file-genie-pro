@@ -79,7 +79,6 @@ def get_drive_usage(drive_letter):
                 'percentFull': (stat.used / stat.total * 100) if stat.total > 0 else 0
             }
     except Exception as e:
-        print(f"Error getting drive usage for {drive_letter}: {e}")
         return {
             'total': 0,
             'used': 0,
@@ -148,8 +147,6 @@ def analyze_all_drives(drives):
     all_projects = {}
 
     for drive_letter in drives:
-        print(f"Analyzing drive {drive_letter}:")
-
         # Get drive usage
         usage = get_drive_usage(drive_letter)
 
@@ -188,7 +185,6 @@ def analyze_all_drives(drives):
 
 def main():
     """Main entry point for command-line usage."""
-    print(f"Analyzing drives: {', '.join(DRIVES_CONFIG)}")
     analysis = analyze_all_drives(DRIVES_CONFIG)
 
     # Output as JSON

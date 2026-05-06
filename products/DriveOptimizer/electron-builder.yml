@@ -1,0 +1,74 @@
+appId: com.eve-systems.drive-optimizer
+productName: Drive Optimizer Pro
+directories:
+  buildResources: assets
+  output: dist
+files:
+  - from: src
+    to: src
+  - from: core
+    to: core
+  - from: node_modules
+    to: node_modules
+  - from: package.json
+    to: .
+
+win:
+  target:
+    - msi
+    - portable
+  certificateFile: null
+  certificatePassword: null
+  signingHashAlgorithms:
+    - sha256
+  sign: ./customSign.js
+
+  # Installer customization
+  artifactName: ${productName}-${version}-${arch}.${ext}
+
+  # Icon configuration
+  icon: assets/icon.ico
+
+  # Installer header
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+
+msi:
+  # Windows Installer customization
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Drive Optimizer Pro
+  installerHeaderIcon: assets/icon.ico
+  installerSidebar: assets/installer-sidebar.bmp
+
+portable:
+  artifactName: ${productName}-${version}-portable.${ext}
+
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Drive Optimizer Pro
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  installerSidebar: assets/installer-sidebar.bmp
+  installerHeaderIcon: assets/icon.ico
+
+# macOS configuration (future)
+mac:
+  target:
+    - dmg
+  category: public.app-category.utilities
+  icon: assets/icon.icns
+
+linux:
+  target:
+    - AppImage
+  icon: assets/icon.png
+
+publish:
+  provider: generic
+  url: https://example.com/releases

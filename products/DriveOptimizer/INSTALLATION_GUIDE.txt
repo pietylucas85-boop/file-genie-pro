@@ -1,0 +1,279 @@
+================================================================================
+DRIVE OPTIMIZER PRO - INSTALLATION GUIDE
+Version 1.0.0
+================================================================================
+
+SYSTEM REQUIREMENTS
+===================
+
+Minimum Requirements:
+  • Windows 10 (Build 19045) or Windows 11 (Build 22000 or later)
+  • Intel/AMD Processor (2.0 GHz or faster, quad-core recommended)
+  • 4 GB RAM
+  • 500 MB free disk space for installation
+  • 5 GB free backup space for safe optimization
+
+Recommended Requirements:
+  • Windows 11 (latest build)
+  • Intel i5/AMD Ryzen 5 or better
+  • 8+ GB RAM
+  • SSD with 1 GB free space
+  • 10+ GB backup space
+
+Supported Operating Systems:
+  ✓ Windows 10 (all versions, 19045+)
+  ✓ Windows 11 (all versions)
+  ✗ Windows 7, 8, 8.1 (not supported)
+  ✗ macOS (use macOS DMG when available)
+  ✗ Linux (use Linux AppImage when available)
+
+Network:
+  • Internet connection required for license verification (first run only)
+  • Offline use supported after initial activation
+  • No internet needed for optimization operations
+
+INSTALLATION METHODS
+====================
+
+METHOD 1: MSI INSTALLER (RECOMMENDED)
+-------------------------------------
+
+This is the recommended method for most users.
+
+Steps:
+  1. Download "drive-optimizer-pro-1.0.0-x64.msi"
+  2. Double-click the MSI file to launch the installer
+  3. Click "Next >" on the welcome screen
+  4. Choose installation directory (default: C:\Program Files\Drive Optimizer Pro)
+  5. Choose Start Menu folder (default: Drive Optimizer Pro)
+  6. Select installation options:
+     ☑ Create desktop shortcut
+     ☑ Add to Start Menu
+     ☑ Launch application after installation
+  7. Click "Install" to begin installation
+  8. Installation will complete (typically 30-60 seconds)
+  9. Click "Finish" to close the installer
+
+Desktop Shortcuts:
+  • Desktop shortcut created automatically (if selected)
+  • Start Menu shortcut available under "Drive Optimizer Pro"
+  • Quick Launch available from taskbar
+
+First Launch:
+  • Application will open automatically after installation
+  • License agreement will appear (accept to continue)
+  • First-time setup wizard will guide you through configuration
+
+Uninstallation via MSI:
+  1. Settings > Apps > Apps & Features
+  2. Find "Drive Optimizer Pro"
+  3. Click "Uninstall"
+  4. Confirm removal
+  5. Click "Finish"
+
+Note on Updates:
+  • MSI can be installed over existing version to upgrade
+  • Manual backup recommended before upgrading
+  • Previous configuration is preserved
+
+METHOD 2: PORTABLE EXECUTABLE
+-----------------------------
+
+Use this method for portable/USB installations or testing.
+
+Steps:
+  1. Download "drive-optimizer-pro-1.0.0-portable.exe"
+  2. Save to desired location (e.g., USB drive, Documents folder)
+  3. Double-click the executable to launch
+  4. License agreement will appear on first run
+  5. Application will start after accepting license
+
+No Installation Required:
+  • No registry entries created
+  • No system-wide shortcuts
+  • Can run from any location
+  • Safe to run from USB drives
+  • Multiple versions can coexist
+
+Portable Benefits:
+  • No admin rights required (usually)
+  • Minimal system footprint
+  • Easy to move between machines
+  • Good for testing/evaluation
+  • No uninstallation needed (just delete)
+
+Portable Limitations:
+  • No automatic updates
+  • No Start Menu shortcut
+  • No desktop shortcut (create manually if needed)
+  • Configuration stored in local app folder
+
+USB Installation:
+  1. Copy portable.exe to USB drive
+  2. Plug USB into any Windows machine
+  3. Run the executable directly
+  4. Complete, ready to use
+
+Cleanup:
+  • Simply delete the portable.exe file
+  • User data stored in %APPDATA%\DriveOptimizer (can be deleted)
+  • No registry entries to clean up
+
+CONFIGURATION AFTER INSTALLATION
+=================================
+
+First Run Setup:
+  1. Accept License Agreement
+  2. Configure backup drive location (default: H:)
+  3. Select which drives to analyze (C: recommended)
+  4. Configure safety level (High/Medium/Low)
+  5. Set up file exclusions (if needed)
+
+Backup Drive Configuration:
+  • Required: 5 GB minimum free space
+  • Recommended: 10% of total analyzed drives size
+  • Can be external drive, USB, or another internal drive
+  • Must be accessible and writable
+  • Path: Settings > Backup Configuration
+
+Safety Level:
+  • High: Maximum protection, conservative plans
+  • Medium: Balanced protection and space recovery
+  • Low: Aggressive optimization, requires careful review
+  • Recommended: High for first-time users
+
+File Exclusions:
+  • Add folders to skip during analysis
+  • Useful for important project directories
+  • Settings > File Exclusions
+
+TROUBLESHOOTING INSTALLATION
+=============================
+
+Problem: "Windows Protected Your PC" during installation
+Solution:
+  1. Click "More info"
+  2. Click "Run anyway"
+  3. This is a SmartScreen warning for new applications
+  4. The application is digitally signed and safe
+
+Problem: "The specified service does not exist" error
+Solution:
+  1. Run installer as Administrator:
+     - Right-click MSI file
+     - Select "Run as administrator"
+  2. Complete installation as admin user
+  3. Application can then be run by any user
+
+Problem: Installation fails with error code 1603
+Solution:
+  1. Uninstall any previous version first
+  2. Restart Windows
+  3. Run installer as Administrator
+  4. If still failing, try portable version instead
+
+Problem: "Administrator privileges required" message
+Solution:
+  • First installation requires admin rights
+  • Subsequent launches work with user account
+  • Request admin permission if prompted
+  • Run as administrator: right-click > "Run as administrator"
+
+Problem: Application won't start after installation
+Solution:
+  1. Restart Windows computer
+  2. Run application as administrator (once)
+  3. If still failing, check error.log in %APPDATA%\DriveOptimizer
+  4. Contact support with error log contents
+
+Problem: Installer won't run (corrupted download)
+Solution:
+  1. Delete the downloaded MSI/EXE file
+  2. Re-download from official source
+  3. Verify file integrity (check SHA256 in CHECKSUMS.txt)
+  4. Try installation again
+
+VERIFICATION AFTER INSTALLATION
+================================
+
+Verify Successful Installation:
+  ✓ Shortcut appears on Desktop (if selected)
+  ✓ Shortcut appears in Start Menu
+  ✓ Application launches without errors
+  ✓ License agreement appears on first run
+  ✓ Welcome wizard displays properly
+  ✓ Settings menu accessible
+  ✓ Analysis can be initiated
+
+Check File Permissions:
+  • User should have read/write access to Application folder
+  • User should have read/write access to Backup drive
+  • User should have read-only access to analyzed drives
+
+Verify Backup Drive Access:
+  1. Open Drive Optimizer Pro
+  2. Go to Settings > Backup Configuration
+  3. Click "Test Backup Path"
+  4. Should see green "OK" status if accessible
+
+UNINSTALLATION
+==============
+
+Method 1: Via Settings/Control Panel (Recommended)
+  1. Open Windows Settings
+  2. Go to Apps > Apps & Features
+  3. Find "Drive Optimizer Pro"
+  4. Click "Uninstall"
+  5. Confirm in uninstall dialog
+  6. Click "Finish"
+  7. Restart computer (optional but recommended)
+
+Method 2: Via Add/Remove Programs
+  1. Control Panel > Programs > Programs and Features
+  2. Find "Drive Optimizer Pro"
+  3. Right-click and select "Uninstall"
+  4. Follow prompts to completion
+
+Method 3: Manual Uninstallation (Advanced)
+  1. Close Drive Optimizer Pro completely
+  2. Uninstall via method 1 or 2
+  3. Delete folder: C:\Program Files\Drive Optimizer Pro
+  4. Delete user data (optional): %APPDATA%\DriveOptimizer
+     - This preserves your settings if reinstalling
+  5. Delete Desktop shortcut
+  6. Clean empty Start Menu folder
+
+Cleanup User Data:
+  • To preserve settings: do NOT delete %APPDATA%\DriveOptimizer
+  • To clean completely: delete %APPDATA%\DriveOptimizer folder
+  • Log files: %APPDATA%\DriveOptimizer\*.log
+
+Portable Version Cleanup:
+  • Delete the executable file
+  • Delete %APPDATA%\DriveOptimizer folder (if desired)
+  • No other cleanup needed
+
+GETTING HELP
+============
+
+If you encounter issues during installation:
+
+1. Check TROUBLESHOOTING_FAQ.txt for common solutions
+2. Verify system meets requirements above
+3. Check that no antivirus is blocking installation
+4. Try portable version if MSI fails
+5. Review error logs in %APPDATA%\DriveOptimizer\error.log
+
+Contact Support:
+  Email: support@eve-systems.com
+  Website: https://eve-systems.com/support
+  Documentation: https://eve-systems.com/docs
+
+Online Resources:
+  • Installation video: https://eve-systems.com/videos/install
+  • FAQ: https://eve-systems.com/faq
+  • Knowledge base: https://eve-systems.com/kb
+
+================================================================================
+Installation Complete! Begin with the Quick Start Guide in README.txt
+================================================================================

@@ -1,0 +1,266 @@
+================================================================================
+DRIVE OPTIMIZER PRO - LICENSE AGREEMENT
+Version 1.0.0
+================================================================================
+
+IMPORTANT: PLEASE READ THIS LICENSE AGREEMENT CAREFULLY BEFORE INSTALLING AND
+USING DRIVE OPTIMIZER PRO. BY INSTALLING OR USING THIS SOFTWARE, YOU AGREE TO
+BE BOUND BY THE TERMS OF THIS AGREEMENT.
+
+1. GRANT OF LICENSE
+===================
+
+EVE Systems ("Licensor") grants you a non-exclusive, non-transferable license to
+use Drive Optimizer Pro ("Software") subject to the terms and conditions of this
+agreement.
+
+License Type: Commercial Software License
+Licensed to: Individual user or organization (as per purchase)
+Permitted use: Optimization and analysis of local file systems
+Number of installations: One per license
+Term: Perpetual (unless terminated per section 7)
+
+2. PERMITTED USE
+================
+
+You are permitted to:
+
+✓ Install and use Drive Optimizer Pro on one Windows computer per license
+✓ Make one backup copy for archival purposes only
+✓ Run analysis and optimization on your owned drives
+✓ Receive technical support (if purchased)
+✓ Receive updates to the Software (if purchased)
+✓ Transfer license to another user if requested in writing
+
+You are NOT permitted to:
+
+✗ Sublicense, resell, or transfer the Software without explicit written consent
+✗ Modify, reverse-engineer, decompile, or attempt to derive source code
+✗ Use the Software for commercial purposes without Enterprise license
+✗ Rent, lease, or allow temporary use by third parties
+✗ Remove copyright notices or license information
+✗ Use the Software on more than one computer per license
+✗ Use the Software on network drives or shared systems (without Multi-Seat license)
+✗ Merge the Software with other applications
+✗ Circumvent license verification or activation mechanisms
+
+3. INTELLECTUAL PROPERTY RIGHTS
+===============================
+
+Ownership:
+  • Drive Optimizer Pro and all components are owned by EVE Systems
+  • This license does NOT grant ownership; only limited use rights
+  • All intellectual property rights are reserved by Licensor
+
+Protected Materials:
+  • Source code
+  • Algorithms
+  • Design
+  • Documentation
+  • Trademark and brand identity
+
+Your Content:
+  • You retain all rights to files analyzed and optimized by the Software
+  • Licensor may anonymously analyze usage patterns for improvement
+  • No personal data is collected or transmitted
+
+4. WARRANTY DISCLAIMER
+====================
+
+DISCLAIMER OF WARRANTIES:
+
+THE SOFTWARE IS PROVIDED "AS-IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+Specifically:
+  • No warranty that Software will be error-free
+  • No warranty that Software will meet your specific needs
+  • No warranty that Software will be uninterrupted
+  • No warranty regarding analysis accuracy
+  • No warranty of results or space freed
+  • No warranty of data recovery capability
+
+5. LIMITATION OF LIABILITY
+==========================
+
+Liability Cap:
+  • Licensor's total liability is limited to the amount you paid for the license
+  • If no fee was paid, liability is limited to $50 USD
+
+Excluded Damages:
+  Licensor is NOT liable for:
+  • Loss of data or files (even if warned of possibility)
+  • Loss of profits or business
+  • Loss of use or business interruption
+  • Indirect, incidental, or consequential damages
+  • Third-party claims related to Software use
+
+This limitation applies even if Licensor has been advised of the possibility
+of such damages.
+
+6. YOUR RESPONSIBILITIES
+========================
+
+You are responsible for:
+  1. Maintaining secure backups of all important data
+  2. Creating backup before using Software optimization
+  3. Reviewing optimization plans before execution
+  4. Ensuring adequate backup space (minimum 5GB)
+  5. Understanding that deleted files cannot be recovered
+  6. Testing on non-critical drives first
+  7. Installing and maintaining antivirus software
+  8. Complying with all applicable laws
+
+7. TERMINATION
+==============
+
+This license is effective until terminated:
+
+Automatic Termination:
+  • License terminates if you violate any term
+  • Upon termination, you must uninstall and destroy all copies
+  • Licensor may terminate at any time with 30 days written notice
+
+Upon Termination:
+  • Your right to use Software immediately ceases
+  • You must uninstall the Software
+  • You must delete all copies
+  • Sections 3, 4, 5, and 6 survive termination
+
+8. THIRD-PARTY COMPONENTS
+=========================
+
+Drive Optimizer Pro includes open-source and third-party components licensed
+under various licenses. These components retain their original licenses:
+
+Included Components:
+  • Electron: MIT License
+  • Express.js: MIT License
+  • React: MIT License
+  • Node.js: MIT License
+  • Winston (logging): MIT License
+  • uuid: MIT License
+  • CORS middleware: MIT License
+
+For full details on open-source components, see OPEN_SOURCE_LICENSES.txt
+
+9. PRIVACY
+==========
+
+Drive Optimizer Pro:
+  • Does NOT collect personal data
+  • Does NOT phone home with usage information
+  • Does NOT transmit analysis results
+  • Does NOT track user behavior
+  • Does NOT embed advertisements
+  • Does NOT require internet after activation
+
+Your Data:
+  • All analysis occurs locally on your machine
+  • Backup files stored only on your backup drive
+  • Logs stored in %APPDATA%\DriveOptimizer
+  • You maintain full control and ownership
+
+See PRIVACY_POLICY.txt for complete privacy information.
+
+10. SUPPORT & MAINTENANCE
+=========================
+
+Support Included:
+  • Email support (standard)
+  • Documentation and FAQ
+  • Error reporting and logging
+  • Bug fixes (if purchased with support)
+
+Support NOT Included:
+  • Telephone support (unless purchased separately)
+  • Custom training or consulting
+  • Data recovery from failed optimization
+  • Performance optimization beyond Software
+
+Updates & Patches:
+  • Security updates: provided automatically
+  • Feature updates: available if subscription active
+  • Legacy support: 2 years of critical updates
+
+11. EVALUATION LICENSE
+======================
+
+If you are using Drive Optimizer Pro in evaluation mode:
+
+Limitations:
+  • 30-day evaluation period
+  • Some features may be limited
+  • "Evaluation" watermark may appear
+  • Usage may be monitored for evaluation purposes
+  • Data may be deleted at end of evaluation period
+
+Conversion:
+  • Purchase license to continue use after 30 days
+  • Evaluation can be extended by Licensor discretion
+  • Contact sales@eve-systems.com for licensing
+
+12. EXPORT COMPLIANCE
+====================
+
+Export Controls:
+  • Drive Optimizer Pro is subject to US export laws
+  • Software uses standard encryption (allowed for export)
+  • Users agree to comply with all applicable export laws
+  • Prohibited uses: Iran, North Korea, Syria, Sudan, etc.
+
+13. GOVERNING LAW
+=================
+
+This agreement is governed by:
+  • Laws of United States (Delaware)
+  • Venue: Delaware state courts
+  • Jurisdiction: Federal courts in Delaware district
+
+14. ENTIRE AGREEMENT
+====================
+
+This agreement constitutes the entire agreement between you and Licensor
+regarding Drive Optimizer Pro. It supersedes all prior agreements,
+understandings, and negotiations.
+
+Amendments:
+  • Licensor may update this agreement at any time
+  • Continued use constitutes acceptance of new terms
+  • You will be notified of material changes 30 days in advance
+
+15. CONTACT & LEGAL
+===================
+
+Questions About This License:
+  Email: legal@eve-systems.com
+
+Disputes:
+  1. Send written notice to legal@eve-systems.com
+  2. Provide specific terms in question and your position
+  3. Licensor will respond within 30 days
+  4. If unresolved, subject to arbitration per this license
+
+16. SEVERABILITY
+================
+
+If any provision is found invalid, remaining provisions continue in effect.
+
+ACCEPTANCE
+==========
+
+You acknowledge that:
+  ✓ You have read this agreement
+  ✓ You understand its terms
+  ✓ You agree to be bound by its terms
+  ✓ You have the authority to bind yourself or your organization
+
+Installation or use of Drive Optimizer Pro indicates your acceptance of these
+terms and conditions.
+
+================================================================================
+Last Updated: 2026-05-05
+Drive Optimizer Pro Version: 1.0.0
+Copyright © 2026 EVE Systems. All Rights Reserved.
+================================================================================

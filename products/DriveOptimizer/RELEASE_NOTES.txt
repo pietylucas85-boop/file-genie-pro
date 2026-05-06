@@ -1,0 +1,213 @@
+================================================================================
+DRIVE OPTIMIZER PRO - RELEASE NOTES
+Version 1.0.0
+Release Date: 2026-05-05
+================================================================================
+
+OVERVIEW
+--------
+Drive Optimizer Pro is a professional disk space management and performance
+optimization tool for Windows. It analyzes your drives to identify duplicate
+files, wasted space, and optimization opportunities, then safely executes
+cleanup operations with comprehensive safety checks.
+
+FEATURES
+--------
+
+Core Functionality:
+  • Intelligent duplicate file detection using MD5 hashing
+  • Multi-drive analysis (supports C, D, E, F, H, J drives)
+  • Tier-aware storage optimization (NVMe, SATA, USB, HDD)
+  • Automated cleanup plan generation
+  • Safety-first execution with pre-flight checks
+  • Real-time progress monitoring
+  • Detailed result reporting
+
+Safety & Validation:
+  • System file protection (Windows, Program Files, etc.)
+  • Protected user paths (AppData, Documents, Desktop, etc.)
+  • File locking detection with warnings
+  • Backup space validation (minimum 5GB required)
+  • Safety scoring (0.0-1.0 scale)
+  • Comprehensive error handling
+  • Execution rollback support
+
+Performance:
+  • Fast duplicate detection algorithm
+  • Optimized drive scanning
+  • Efficient file movement operations
+  • Low system resource usage
+  • Multi-threaded processing support
+
+SYSTEM REQUIREMENTS
+-------------------
+
+Operating System:
+  • Windows 10 (Build 19045 or later)
+  • Windows 11 (Build 22000 or later)
+
+Hardware:
+  • Processor: 2.0 GHz or faster (quad-core recommended)
+  • RAM: 4 GB minimum (8 GB recommended)
+  • Disk Space: 500 MB for installation, plus analysis space
+  • Backup Drive: Minimum 5 GB free space required
+
+INSTALLATION
+------------
+
+From MSI Installer (Recommended):
+  1. Download drive-optimizer-pro-1.0.0-x64.msi
+  2. Run the installer
+  3. Follow the installation wizard
+  4. Launch from Start Menu > Drive Optimizer Pro
+  5. Accept the license agreement on first run
+
+Portable Version:
+  1. Download drive-optimizer-pro-1.0.0-portable.exe
+  2. Run the executable directly (no installation required)
+  3. Note: Portable version does not create shortcuts
+
+GETTING STARTED
+---------------
+
+First Run:
+  1. Launch Drive Optimizer Pro
+  2. Review and accept the license agreement
+  3. Select drives to analyze (C: drive is recommended for first use)
+  4. Click "Analyze Drives" to scan for duplicates and wasted space
+  5. Review the analysis results
+
+Review & Approve:
+  1. Review the cleanup plan before execution
+  2. Check the safety score (must be >= 0.8 to proceed)
+  3. Verify no critical files are in the move/delete list
+  4. Click "Approve" to proceed
+
+Execute:
+  1. Pre-flight checks will run (backup space, process locking, etc.)
+  2. Review any warnings and confirm to proceed
+  3. Optimization will begin with real-time progress display
+  4. Review results when complete
+
+WHAT'S NEW IN VERSION 1.0.0
+---------------------------
+
+Initial Release Features:
+  ✓ Full duplicate file detection engine
+  ✓ Multi-drive analysis and reporting
+  ✓ Tier-aware optimization planning
+  ✓ Comprehensive safety validation framework
+  ✓ Pre-flight checklist system
+  ✓ Modern React-based user interface
+  ✓ Real-time progress monitoring
+  ✓ Detailed logging and error reporting
+
+KNOWN ISSUES
+------------
+
+1. Large File Handling:
+   • Files larger than 2GB may take longer to analyze
+   • Very large drives (>10TB) require patient initial scan
+
+2. Network Drives:
+   • Currently only analyzes local NTFS drives
+   • Network/SMB shares not yet supported
+
+3. Cloud Storage Integration:
+   • OneDrive, Google Drive folders analyzed but not optimized
+   • Recommendations provided; manual optimization required
+
+4. Antivirus Interaction:
+   • Some antivirus software may slow file operations
+   • Temporary disable if optimization is very slow
+   • Restoration will complete even if slower
+
+FREQUENTLY ASKED QUESTIONS
+--------------------------
+
+Q: Is my data safe?
+A: Yes. Drive Optimizer Pro includes multiple safety checks:
+   • System file protection prevents OS corruption
+   • Safety scoring ensures plan safety (0.8+ required)
+   • Backup requirement (5GB) enables recovery
+   • Pre-flight checks verify all preconditions
+
+Q: What happens if optimization fails?
+A: All operations are logged and can be rolled back:
+   • Keep backup for 30 days (automatic cleanup after)
+   • Detailed error logs in %APPDATA%\DriveOptimizer\error.log
+   • Support team can assist with recovery
+
+Q: How long does analysis take?
+A: Depends on drive size and system speed:
+   • Typical (1TB): 5-10 minutes
+   • Large (5TB): 30-60 minutes
+   • Very Large (10TB+): 2+ hours
+   • Consider running overnight for large drives
+
+Q: Can I cancel during optimization?
+A: Yes, safely:
+   • Click "Cancel" button during progress
+   • Current operation will complete
+   • Already completed moves persist
+   • Incomplete operations are rolled back
+
+Q: How much space will I free?
+A: Highly variable:
+   • Duplicate removal: typically 5-20% of analyzed space
+   • Archive optimization: typically 10-30% of system drive
+   • Actual results depend on your file organization
+
+SUPPORT & TROUBLESHOOTING
+-------------------------
+
+For help with common issues, see TROUBLESHOOTING_FAQ.txt
+
+Contact Support:
+  Email: support@eve-systems.com
+  Website: https://eve-systems.com/support
+  Documentation: https://eve-systems.com/docs/drive-optimizer
+
+UNINSTALLATION
+--------------
+
+Via Control Panel:
+  1. Open Settings > Apps > Apps & Features
+  2. Find "Drive Optimizer Pro"
+  3. Click uninstall and confirm
+  4. Restart recommended but not required
+
+Manual Cleanup After Uninstall:
+  1. Delete user data: %APPDATA%\DriveOptimizer (optional)
+  2. Delete shortcuts from Start Menu (optional)
+  3. Delete Desktop shortcut (if created)
+
+Portable Version:
+  • Simply delete the executable
+  • No registry entries or dependencies installed
+
+LICENSE & TERMS
+---------------
+
+Drive Optimizer Pro is provided under a Commercial License.
+See LICENSE.txt for full terms and conditions.
+
+PRIVACY
+-------
+
+Drive Optimizer Pro does not collect personal data or phone home.
+All analysis and optimization occurs locally on your machine.
+See PRIVACY_POLICY.txt for complete privacy information.
+
+CHANGELOG
+---------
+
+Version 1.0.0 (2026-05-05):
+  • Initial public release
+  • Full feature set as described above
+  • Comprehensive testing completed
+  • Ready for production use
+
+================================================================================
+Thank you for using Drive Optimizer Pro!
+================================================================================

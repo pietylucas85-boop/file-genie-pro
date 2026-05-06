@@ -461,9 +461,11 @@ class OptimizationValidator:
     def _path_matches_pattern(path: str, pattern: str) -> bool:
         """Check if path matches a pattern (with wildcards)"""
         # Convert wildcard pattern to regex
-        pattern = pattern.replace('*', '.*')
+        # Escape special regex chars first, then replace * with .*
+        pattern = re.escape(pattern)
+        pattern = pattern.replace(r'\*', '.*')
         regex = f"^{pattern}.*"
-        return bool(re.match(regex, path))
+        return bool(re.match(regex, path, re.IGNORECASE))
 
 
 def create_example_plan() -> Dict[str, Any]:
