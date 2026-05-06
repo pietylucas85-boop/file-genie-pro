@@ -234,6 +234,25 @@ class VoiceOrchestrator:
         print(f"  Total: {stats['escalations']['total_escalations']}")
         print(f"  By reason: {stats['escalations']['by_reason']}")
 
+    def show_escalation_dashboard(self):
+        """Display the escalation dashboard."""
+        self.nexus.show_escalation_dashboard()
+
+    def show_traces(self):
+        """Display recorded traces."""
+        traces = self.nexus.list_traces()
+        print("\n" + "="*60)
+        print("EVE NEXUS - RECORDED TRACES")
+        print("="*60)
+        print(f"\nTotal Traces: {len(traces)}")
+
+        if traces:
+            print("\nRecent Traces:")
+            for trace_id in traces[-10:]:
+                stats = self.nexus.get_trace_stats(trace_id)
+                print(f"  [{stats['status']}] {trace_id}: {stats.get('span_count', 0)} spans, " + \
+                      f"{stats.get('total_duration_ms', 0):.0f}ms")
+
     def cleanup(self):
         """Cleanup resources."""
         print("\n[VOICE] Cleaning up...")
@@ -249,7 +268,7 @@ def main():
     parser = argparse.ArgumentParser(description="EVE Nexus Voice Orchestrator")
     parser.add_argument(
         "--mode",
-        choices=["interactive", "test", "agents", "memory", "stats"],
+        choices=["interactive", "test", "agents", "memory", "stats", "escalations", "traces"],
         default="test",
         help="Mode to run in (default: test)"
     )
@@ -280,6 +299,10 @@ def main():
             orchestrator.show_memory()
         elif args.mode == "stats":
             orchestrator.show_stats()
+        elif args.mode == "escalations":
+            orchestrator.show_escalation_dashboard()
+        elif args.mode == "traces":
+            orchestrator.show_traces()
         elif args.command:
             orchestrator.process_text_command(args.command)
 

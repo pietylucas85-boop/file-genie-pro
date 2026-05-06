@@ -14,6 +14,7 @@ from core.escalation import EscalationHandler, EscalationReason, TimeoutPolicy, 
 from core.state_machine import Task, State
 from core.agent_dispatcher import RufloDispatcher
 from memory.memory_store import MemoryStore
+from observability import Tracer, EscalationDashboard, ContextManager
 
 
 class EVENextus:
@@ -29,6 +30,10 @@ class EVENextus:
         self.dispatcher = RufloDispatcher()
         self.processed_tasks = {}
 
+        # Phase 4: Observability
+        self.tracer = Tracer(trace_dir="./traces")
+        self.escalation_dashboard = EscalationDashboard(dashboard_dir="./escalations")
+
         # Register escalation callback for human notification
         self.escalation_handler.register_callback(self._on_escalation)
 
@@ -36,15 +41,31 @@ class EVENextus:
         """
         Process a voice command through EVE Nexus.
         Returns task result with status and output.
+        Includes distributed tracing and escalation handling.
         """
+        trace_id = str(uuid.uuid4())[:12]
+        self.tracer.start_trace(trace_id)
+        ContextManager.set_trace_id(trace_id)
+
         print(f"\n{'='*60}")
         print(f"EVE Nexus: Processing voice command")
         print(f"Command: {voice_command}")
+        print(f"Trace ID: {trace_id}")
         print(f"{'='*60}")
 
-        # Route command
+        # Span: Routing
+        routing_span = self.tracer.start_span(trace_id, "routing", attributes={
+            "voice_command": voice_command
+        })
+        ContextManager.set_span(routing_span)
+
         task = self.director.route_command(voice_command)
         print(f"[ROUTING] Task {task.task_id} routed to {task.target_department}")
+
+        routing_span.set_attribute("task_id", task.task_id)
+        routing_span.set_attribute("target_department", task.target_department)
+        self.tracer.end_span(routing_span)
+
         self.memory.write(
             f"task:{task.task_id}:routing",
             {
@@ -57,6 +78,8 @@ class EVENextus:
         # Check if routing failed
         if task.state == State.FAILED:
             print(f"[ERROR] Routing failed: {task.error}")
+            self._record_escalation(task, "routing_failed")
+            self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
         # Set task parameters
@@ -65,9 +88,20 @@ class EVENextus:
 
         print(f"[CONFIG] Timeout: {task.timeout_seconds}s, Budget: ${task.cost_budget}")
 
-        # Simulate factory execution
+        # Span: Execution
+        exec_span = self.tracer.start_span(trace_id, "execution", attributes={
+            "target_department": task.target_department,
+            "timeout_seconds": task.timeout_seconds,
+            "cost_budget": task.cost_budget
+        })
+        ContextManager.set_span(exec_span)
+
         print(f"[EXECUTING] Dispatching to {task.target_department} factory agents...")
         task = self._execute_factory(task)
+
+        exec_span.set_attribute("cost_spent", task.cost_spent)
+        exec_span.set_attribute("agents_executed", task.result.get("agents_executed", []) if task.result else [])
+        self.tracer.end_span(exec_span, status="OK" if task.state != State.FAILED else "ERROR")
 
         # Check health
         escalation_reason = self.escalation_handler.check_task_health(task)
@@ -78,21 +112,38 @@ class EVENextus:
                 escalation_reason,
                 f"Task exceeded {escalation_reason.value}"
             )
+            self._record_escalation(task, escalation_reason.value)
+            self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
-        # Validation
+        # Span: Validation
+        val_span = self.tracer.start_span(trace_id, "validation")
+        ContextManager.set_span(val_span)
+
         print(f"[VALIDATING] Checking output schema...")
         if not self.director.validate_task_result(task):
             print(f"[ERROR] Validation failed: output missing required fields")
             task = self.director.process_failed(task, "Validation failed: missing fields")
+            self.tracer.end_span(val_span, status="ERROR")
+            self._record_escalation(task, "validation_failed")
+            self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
-        # QA Gate (parallel)
+        self.tracer.end_span(val_span, status="OK")
+
+        # Span: QA Gate
+        qa_span = self.tracer.start_span(trace_id, "qa_checking")
+        ContextManager.set_span(qa_span)
+
         print(f"[QA] Running quality checks...")
         task = self._qa_check(task)
 
+        self.tracer.end_span(qa_span, status="OK" if task.state != State.FAILED else "ERROR")
+
         if task.state == State.FAILED:
             print(f"[ERROR] QA gate failed: {task.error}")
+            self._record_escalation(task, "qa_failed")
+            self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
         # Complete
@@ -107,6 +158,9 @@ class EVENextus:
             department=task.target_department,
             ttl_seconds=3600
         )
+
+        # Save trace
+        self.tracer.save_trace(trace_id)
 
         return self._format_response(task)
 
@@ -189,6 +243,20 @@ class EVENextus:
             "cost_spent": task.cost_spent
         }
 
+    def _record_escalation(self, task: Task, reason: str):
+        """Record escalation to dashboard."""
+        self.escalation_dashboard.add_escalation(
+            task_id=task.task_id,
+            voice_command=task.voice_command,
+            target_department=task.target_department,
+            escalation_reason=reason,
+            elapsed_seconds=task.elapsed_seconds(),
+            iterations=task.iteration_count,
+            cost_spent=task.cost_spent,
+            error_message=task.error or "",
+            state_at_escalation=task.state.value
+        )
+
     def _on_escalation(self, task: Task, reason: EscalationReason):
         """Callback when task is escalated."""
         print(f"\n{'!'*60}")
@@ -197,6 +265,7 @@ class EVENextus:
         print(f"Reason: {reason.value}")
         print(f"Command: {task.voice_command}")
         print(f"{'!'*60}\n")
+        self._record_escalation(task, reason.value)
 
     def get_memory(self, key: str):
         """Retrieve from memory store."""
@@ -213,6 +282,22 @@ class EVENextus:
             "memory": self.memory.get_stats(),
             "escalations": self.escalation_handler.get_escalation_stats()
         }
+
+    def show_escalation_dashboard(self):
+        """Display the escalation dashboard."""
+        self.escalation_dashboard.display_dashboard()
+
+    def export_escalations_as_json(self) -> str:
+        """Export escalations as JSON."""
+        return self.escalation_dashboard.export_dashboard_as_json()
+
+    def get_trace_stats(self, trace_id: str) -> dict:
+        """Get statistics for a specific trace."""
+        return self.tracer.get_trace_stats(trace_id)
+
+    def list_traces(self) -> list:
+        """List all recorded traces."""
+        return self.tracer.list_traces()
 
 
 def main():
