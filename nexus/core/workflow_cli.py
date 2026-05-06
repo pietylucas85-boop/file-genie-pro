@@ -97,7 +97,7 @@ def enqueue_task_cmd(args):
     task = queue.enqueue_task(
         user_id=args.user_id,
         voice_command=args.command,
-        workflow_id=args.workflow_id,
+        workflow_id=args.workflow,
         priority=priority
     )
 

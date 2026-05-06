@@ -1,0 +1,19 @@
+{
+  "queues": {
+    "alice": [
+      "task-d52a0653"
+    ],
+    "bob": [
+      "task-34f32707"
+    ]
+  },
+  "user_history": {
+    "alice": [
+      "task-d52a0653"
+    ],
+    "bob": [
+      "task-34f32707"
+    ]
+  },
+  "updated_at": "2026-05-05T20:14:08.419775"
+}

@@ -1,0 +1,44 @@
+{
+  "workflow_id": "auth-system",
+  "name": "Auth System Refactor",
+  "description": "Complete refactor of authentication",
+  "created_at": "2026-05-05T20:13:58.298459",
+  "started_at": null,
+  "completed_at": null,
+  "status": "pending",
+  "total_cost": 0.0,
+  "tasks": {
+    "design": {
+      "task_id": "design",
+      "command": "Design new auth schema",
+      "department": "engineering",
+      "depends_on": [],
+      "timeout_seconds": 120,
+      "cost_budget": 1.0,
+      "retry_count": 0,
+      "max_retries": 3,
+      "status": "pending",
+      "result": null,
+      "error": null,
+      "started_at": null,
+      "completed_at": null
+    },
+    "backend": {
+      "task_id": "backend",
+      "command": "Implement backend",
+      "department": "engineering",
+      "depends_on": [
+        "design"
+      ],
+      "timeout_seconds": 120,
+      "cost_budget": 1.0,
+      "retry_count": 0,
+      "max_retries": 3,
+      "status": "pending",
+      "result": null,
+      "error": null,
+      "started_at": null,
+      "completed_at": null
+    }
+  }
+}
