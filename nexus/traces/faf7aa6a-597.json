@@ -1,30 +1,30 @@
 {
-  "trace_id": "37378519-6d8",
+  "trace_id": "faf7aa6a-597",
   "spans": [
     {
-      "span_id": "945915ec",
-      "trace_id": "37378519-6d8",
+      "span_id": "08a50f62",
+      "trace_id": "faf7aa6a-597",
       "parent_span_id": null,
       "operation_name": "routing",
-      "start_time": 1778025701.393135,
-      "end_time": 1778025701.3936365,
-      "duration_ms": 0.5013942718505859,
+      "start_time": 1778025767.7313867,
+      "end_time": 1778025767.7313867,
+      "duration_ms": 0.0,
       "attributes": {
         "voice_command": "HR, I need to hire a new engineer",
-        "task_id": "bbc330a7-4f7f-4743-9e0c-d71ebf546edb",
+        "task_id": "ae826ec4-69b9-47b4-b4ec-24386a3e595f",
         "target_department": "hr"
       },
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "9cc60da7",
-      "trace_id": "37378519-6d8",
+      "span_id": "581f5636",
+      "trace_id": "faf7aa6a-597",
       "parent_span_id": null,
       "operation_name": "execution",
-      "start_time": 1778025701.3936365,
-      "end_time": 1778025701.5075364,
-      "duration_ms": 113.89994621276855,
+      "start_time": 1778025767.7313867,
+      "end_time": 1778025767.834888,
+      "duration_ms": 103.5013198852539,
       "attributes": {
         "target_department": "hr",
         "timeout_seconds": 120,
@@ -40,29 +40,29 @@
       "status": "OK"
     },
     {
-      "span_id": "f7364068",
-      "trace_id": "37378519-6d8",
+      "span_id": "4daba6b8",
+      "trace_id": "faf7aa6a-597",
       "parent_span_id": null,
       "operation_name": "validation",
-      "start_time": 1778025701.5075364,
-      "end_time": 1778025701.5075364,
+      "start_time": 1778025767.834888,
+      "end_time": 1778025767.834888,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "a7fe886e",
-      "trace_id": "37378519-6d8",
+      "span_id": "f4dd0529",
+      "trace_id": "faf7aa6a-597",
       "parent_span_id": null,
       "operation_name": "qa_checking",
-      "start_time": 1778025701.5075364,
-      "end_time": 1778025701.5075364,
+      "start_time": 1778025767.834888,
+      "end_time": 1778025767.834888,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     }
   ],
-  "created_at": "2026-05-05T20:01:41.507536"
+  "created_at": "2026-05-05T20:02:47.834887"
 }

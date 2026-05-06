@@ -1,30 +1,30 @@
 {
-  "trace_id": "05f3ffc4-fb0",
+  "trace_id": "f330b418-31a",
   "spans": [
     {
-      "span_id": "e43bfa58",
-      "trace_id": "05f3ffc4-fb0",
+      "span_id": "22071b9d",
+      "trace_id": "f330b418-31a",
       "parent_span_id": null,
       "operation_name": "routing",
-      "start_time": 1778025701.5085328,
-      "end_time": 1778025701.5085328,
+      "start_time": 1778025768.0523841,
+      "end_time": 1778025768.0523841,
       "duration_ms": 0.0,
       "attributes": {
-        "voice_command": "Sales, Generate a proposal for the Acme account",
-        "task_id": "9cda3631-5e76-4f19-875b-ad02bb07faf5",
+        "voice_command": "Finance, Forecast Q3 budget",
+        "task_id": "f0d9845f-47b8-40b7-a276-1d2c988fbe26",
         "target_department": "sales"
       },
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "30766db5",
-      "trace_id": "05f3ffc4-fb0",
+      "span_id": "e3008bb8",
+      "trace_id": "f330b418-31a",
       "parent_span_id": null,
       "operation_name": "execution",
-      "start_time": 1778025701.5085328,
-      "end_time": 1778025701.6154368,
-      "duration_ms": 106.9040298461914,
+      "start_time": 1778025768.0523841,
+      "end_time": 1778025768.1598878,
+      "duration_ms": 107.50365257263184,
       "attributes": {
         "target_department": "sales",
         "timeout_seconds": 120,
@@ -40,29 +40,29 @@
       "status": "OK"
     },
     {
-      "span_id": "890e2365",
-      "trace_id": "05f3ffc4-fb0",
+      "span_id": "1406d770",
+      "trace_id": "f330b418-31a",
       "parent_span_id": null,
       "operation_name": "validation",
-      "start_time": 1778025701.6154368,
-      "end_time": 1778025701.6154368,
+      "start_time": 1778025768.1598878,
+      "end_time": 1778025768.1598878,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "4a189914",
-      "trace_id": "05f3ffc4-fb0",
+      "span_id": "6a9efe68",
+      "trace_id": "f330b418-31a",
       "parent_span_id": null,
       "operation_name": "qa_checking",
-      "start_time": 1778025701.6154368,
-      "end_time": 1778025701.6154368,
+      "start_time": 1778025768.1598878,
+      "end_time": 1778025768.1598878,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     }
   ],
-  "created_at": "2026-05-05T20:01:41.615436"
+  "created_at": "2026-05-05T20:02:48.159888"
 }

@@ -1,30 +1,30 @@
 {
-  "trace_id": "65d5f21a-ccc",
+  "trace_id": "4018f682-9e0",
   "spans": [
     {
-      "span_id": "10e331b3",
-      "trace_id": "65d5f21a-ccc",
+      "span_id": "91f3be6b",
+      "trace_id": "4018f682-9e0",
       "parent_span_id": null,
       "operation_name": "routing",
-      "start_time": 1778025701.8333156,
-      "end_time": 1778025701.8333156,
+      "start_time": 1778025768.1613848,
+      "end_time": 1778025768.1613848,
       "duration_ms": 0.0,
       "attributes": {
         "voice_command": "QA, Validate the release candidate",
-        "task_id": "a7bc64d8-fe49-407a-97f1-178c03989ce7",
+        "task_id": "e5e238c4-c7a5-4447-836e-7e1f6fabd667",
         "target_department": "qa"
       },
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "1d39ebd2",
-      "trace_id": "65d5f21a-ccc",
+      "span_id": "d8f084c2",
+      "trace_id": "4018f682-9e0",
       "parent_span_id": null,
       "operation_name": "execution",
-      "start_time": 1778025701.8333156,
-      "end_time": 1778025701.9403632,
-      "duration_ms": 107.04755783081055,
+      "start_time": 1778025768.1613848,
+      "end_time": 1778025768.268391,
+      "duration_ms": 107.00607299804688,
       "attributes": {
         "target_department": "qa",
         "timeout_seconds": 300,
@@ -40,29 +40,29 @@
       "status": "OK"
     },
     {
-      "span_id": "0ff52e03",
-      "trace_id": "65d5f21a-ccc",
+      "span_id": "3f261715",
+      "trace_id": "4018f682-9e0",
       "parent_span_id": null,
       "operation_name": "validation",
-      "start_time": 1778025701.9403632,
-      "end_time": 1778025701.9403632,
+      "start_time": 1778025768.268391,
+      "end_time": 1778025768.268391,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "67c3798e",
-      "trace_id": "65d5f21a-ccc",
+      "span_id": "fd6130ae",
+      "trace_id": "4018f682-9e0",
       "parent_span_id": null,
       "operation_name": "qa_checking",
-      "start_time": 1778025701.9403632,
-      "end_time": 1778025701.9403632,
+      "start_time": 1778025768.268391,
+      "end_time": 1778025768.268391,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     }
   ],
-  "created_at": "2026-05-05T20:01:41.940363"
+  "created_at": "2026-05-05T20:02:48.268390"
 }

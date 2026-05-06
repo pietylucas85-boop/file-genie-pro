@@ -1,30 +1,30 @@
 {
-  "trace_id": "903e0f03-853",
+  "trace_id": "08b546d9-f50",
   "spans": [
     {
-      "span_id": "ba3b3fc5",
-      "trace_id": "903e0f03-853",
+      "span_id": "c63ff9a7",
+      "trace_id": "08b546d9-f50",
       "parent_span_id": null,
       "operation_name": "routing",
-      "start_time": 1778025701.6164372,
-      "end_time": 1778025701.6164372,
+      "start_time": 1778025767.9438906,
+      "end_time": 1778025767.9438906,
       "duration_ms": 0.0,
       "attributes": {
         "voice_command": "Engineering, Fix the bug in the authentication system",
-        "task_id": "4bfe27bf-eeaa-4775-b182-be7159a3ff15",
+        "task_id": "78aab8cd-6728-4b9f-8609-477c25a5eab5",
         "target_department": "engineering"
       },
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "70947db9",
-      "trace_id": "903e0f03-853",
+      "span_id": "41d998a8",
+      "trace_id": "08b546d9-f50",
       "parent_span_id": null,
       "operation_name": "execution",
-      "start_time": 1778025701.6164372,
-      "end_time": 1778025701.7238047,
-      "duration_ms": 107.36751556396484,
+      "start_time": 1778025767.9438906,
+      "end_time": 1778025768.0513859,
+      "duration_ms": 107.49530792236328,
       "attributes": {
         "target_department": "engineering",
         "timeout_seconds": 300,
@@ -40,29 +40,29 @@
       "status": "OK"
     },
     {
-      "span_id": "229216fd",
-      "trace_id": "903e0f03-853",
+      "span_id": "e4e63927",
+      "trace_id": "08b546d9-f50",
       "parent_span_id": null,
       "operation_name": "validation",
-      "start_time": 1778025701.7238047,
-      "end_time": 1778025701.7238047,
+      "start_time": 1778025768.0513859,
+      "end_time": 1778025768.0513859,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     },
     {
-      "span_id": "6f1b89e2",
-      "trace_id": "903e0f03-853",
+      "span_id": "44b1ed63",
+      "trace_id": "08b546d9-f50",
       "parent_span_id": null,
       "operation_name": "qa_checking",
-      "start_time": 1778025701.7238047,
-      "end_time": 1778025701.7238047,
+      "start_time": 1778025768.0513859,
+      "end_time": 1778025768.0513859,
       "duration_ms": 0.0,
       "attributes": {},
       "events": [],
       "status": "OK"
     }
   ],
-  "created_at": "2026-05-05T20:01:41.723804"
+  "created_at": "2026-05-05T20:02:48.051385"
 }
