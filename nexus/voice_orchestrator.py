@@ -253,6 +253,10 @@ class VoiceOrchestrator:
                 print(f"  [{stats['status']}] {trace_id}: {stats.get('span_count', 0)} spans, " + \
                       f"{stats.get('total_duration_ms', 0):.0f}ms")
 
+    def show_analytics(self):
+        """Display the analytics dashboard."""
+        self.nexus.show_analytics_dashboard()
+
     def cleanup(self):
         """Cleanup resources."""
         print("\n[VOICE] Cleaning up...")
@@ -268,7 +272,7 @@ def main():
     parser = argparse.ArgumentParser(description="EVE Nexus Voice Orchestrator")
     parser.add_argument(
         "--mode",
-        choices=["interactive", "test", "agents", "memory", "stats", "escalations", "traces"],
+        choices=["interactive", "test", "agents", "memory", "stats", "escalations", "traces", "analytics"],
         default="test",
         help="Mode to run in (default: test)"
     )
@@ -303,6 +307,8 @@ def main():
             orchestrator.show_escalation_dashboard()
         elif args.mode == "traces":
             orchestrator.show_traces()
+        elif args.mode == "analytics":
+            orchestrator.show_analytics()
         elif args.command:
             orchestrator.process_text_command(args.command)
 

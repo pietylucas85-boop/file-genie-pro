@@ -1,10 +1,11 @@
 """
 EVE Nexus Observability Module.
-Provides distributed tracing and human escalation dashboard.
+Provides distributed tracing, human escalation dashboard, and analytics.
 """
 
 from .tracer import Tracer, TraceSpan, ContextManager
 from .escalation_dashboard import EscalationDashboard, EscalatedTask
+from .analytics import Analytics, TaskMetrics
 
 __all__ = [
     "Tracer",
@@ -12,4 +13,6 @@ __all__ = [
     "ContextManager",
     "EscalationDashboard",
     "EscalatedTask",
+    "Analytics",
+    "TaskMetrics",
 ]

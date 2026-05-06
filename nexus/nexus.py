@@ -14,7 +14,7 @@ from core.escalation import EscalationHandler, EscalationReason, TimeoutPolicy, 
 from core.state_machine import Task, State
 from core.agent_dispatcher import RufloDispatcher
 from memory.memory_store import MemoryStore
-from observability import Tracer, EscalationDashboard, ContextManager
+from observability import Tracer, EscalationDashboard, ContextManager, Analytics
 
 
 class EVENextus:
@@ -33,6 +33,9 @@ class EVENextus:
         # Phase 4: Observability
         self.tracer = Tracer(trace_dir="./traces")
         self.escalation_dashboard = EscalationDashboard(dashboard_dir="./escalations")
+
+        # Phase 6: Analytics
+        self.analytics = Analytics(analytics_dir="./analytics")
 
         # Register escalation callback for human notification
         self.escalation_handler.register_callback(self._on_escalation)
@@ -79,6 +82,7 @@ class EVENextus:
         if task.state == State.FAILED:
             print(f"[ERROR] Routing failed: {task.error}")
             self._record_escalation(task, "routing_failed")
+            self._record_task_metrics(task)
             self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
@@ -113,6 +117,7 @@ class EVENextus:
                 f"Task exceeded {escalation_reason.value}"
             )
             self._record_escalation(task, escalation_reason.value)
+            self._record_task_metrics(task)
             self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
@@ -126,6 +131,7 @@ class EVENextus:
             task = self.director.process_failed(task, "Validation failed: missing fields")
             self.tracer.end_span(val_span, status="ERROR")
             self._record_escalation(task, "validation_failed")
+            self._record_task_metrics(task)
             self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
@@ -143,6 +149,7 @@ class EVENextus:
         if task.state == State.FAILED:
             print(f"[ERROR] QA gate failed: {task.error}")
             self._record_escalation(task, "qa_failed")
+            self._record_task_metrics(task)
             self.tracer.save_trace(trace_id)
             return self._format_response(task)
 
@@ -158,6 +165,9 @@ class EVENextus:
             department=task.target_department,
             ttl_seconds=3600
         )
+
+        # Record metrics
+        self._record_task_metrics(task)
 
         # Save trace
         self.tracer.save_trace(trace_id)
@@ -257,6 +267,24 @@ class EVENextus:
             state_at_escalation=task.state.value
         )
 
+    def _record_task_metrics(self, task: Task):
+        """Record task metrics to analytics system."""
+        agents_executed = 0
+        if task.result and isinstance(task.result, dict):
+            agents_executed = len(task.result.get("agents_executed", []))
+
+        status = "complete" if task.state == State.COMPLETE else "failed"
+
+        self.analytics.record_task(
+            task_id=task.task_id,
+            department=task.target_department,
+            status=status,
+            execution_time_seconds=task.elapsed_seconds(),
+            cost_spent=task.cost_spent,
+            agents_used=agents_executed,
+            error=task.error
+        )
+
     def _on_escalation(self, task: Task, reason: EscalationReason):
         """Callback when task is escalated."""
         print(f"\n{'!'*60}")
@@ -294,6 +322,18 @@ class EVENextus:
     def get_trace_stats(self, trace_id: str) -> dict:
         """Get statistics for a specific trace."""
         return self.tracer.get_trace_stats(trace_id)
+
+    def show_analytics_dashboard(self):
+        """Display the analytics dashboard."""
+        self.analytics.display_dashboard()
+
+    def get_analytics_report(self) -> str:
+        """Get comprehensive analytics report as JSON."""
+        return self.analytics.export_report()
+
+    def get_system_analytics(self) -> dict:
+        """Get overall system analytics."""
+        return self.analytics.get_system_summary()
 
     def list_traces(self) -> list:
         """List all recorded traces."""
