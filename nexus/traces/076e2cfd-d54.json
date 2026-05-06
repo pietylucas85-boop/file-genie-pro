@@ -1,0 +1,68 @@
+{
+  "trace_id": "076e2cfd-d54",
+  "spans": [
+    {
+      "span_id": "c940e924",
+      "trace_id": "076e2cfd-d54",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029495.7662113,
+      "end_time": 1778029495.7662113,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Engineering, final optimization and documentation. Complete: (1) Defragment the HDD (G:) for optimal backup performance, (2) Verify NTFS optimization on all drives, (3) Check and optimize Windows indexing configuration, (4) Set up automated weekly backup from C: and D: to G:, (5) Configure file permissions and access controls, (6) Create comprehensive documentation of final drive layout and purposes, (7) Document mount points and drive assignments, (8) Create quick-reference guide for new drive organization, (9) Set up monitoring for C: and E: drive space to prevent future fullness, (10) Final performance audit - measure improvement in boot time and application launch speed.",
+        "task_id": "f33f557e-9440-4468-90ae-317de5e4fd1d",
+        "target_department": "finance"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "c52df93f",
+      "trace_id": "076e2cfd-d54",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029495.7662113,
+      "end_time": 1778029495.872221,
+      "duration_ms": 106.00972175598145,
+      "attributes": {
+        "target_department": "finance",
+        "timeout_seconds": 120,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "budget_analyst",
+          "forecaster_fin",
+          "auditor"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "1455fc6f",
+      "trace_id": "076e2cfd-d54",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029495.872221,
+      "end_time": 1778029495.872221,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "8edafb9d",
+      "trace_id": "076e2cfd-d54",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029495.872221,
+      "end_time": 1778029495.872221,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T21:04:55.874220"
+}

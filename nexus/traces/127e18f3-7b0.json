@@ -1,0 +1,68 @@
+{
+  "trace_id": "127e18f3-7b0",
+  "spans": [
+    {
+      "span_id": "d6ab9c18",
+      "trace_id": "127e18f3-7b0",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778026822.0028043,
+      "end_time": 1778026822.0028043,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Sales, close",
+        "task_id": "dc53cad0-74ce-42f8-b1c3-30a137b6168e",
+        "target_department": "engineering"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "9553b5d2",
+      "trace_id": "127e18f3-7b0",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778026822.0033019,
+      "end_time": 1778026822.1095648,
+      "duration_ms": 106.2629222869873,
+      "attributes": {
+        "target_department": "engineering",
+        "timeout_seconds": 300,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "architect",
+          "backend_eng",
+          "frontend_eng"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "fdb762d4",
+      "trace_id": "127e18f3-7b0",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778026822.1095648,
+      "end_time": 1778026822.1095648,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "4a7edbb4",
+      "trace_id": "127e18f3-7b0",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778026822.1095648,
+      "end_time": 1778026822.1095648,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:20:22.110563"
+}

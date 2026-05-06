@@ -1,0 +1,68 @@
+{
+  "trace_id": "31506f20-26c",
+  "spans": [
+    {
+      "span_id": "cedfd61a",
+      "trace_id": "31506f20-26c",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029495.4342096,
+      "end_time": 1778029495.4342096,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Engineering, comprehensive drive optimization project. Current state: C: drive 83.9% full (critical bottleneck), E: drive 90% full, 4TB+ total capacity across 6 drives with poor organization. Required deliverables: (1) Complete validation of drive configuration and performance characteristics, (2) Identify all duplicate files across drives, (3) Create detailed migration manifest for file movements, (4) Flag temporary/cache files for deletion, (5) Verify no system/application dependencies will break, (6) Design optimal drive layout based on speed tiers and use cases.",
+        "task_id": "ca6cbe49-cc40-40b4-ab6d-60405d92caa5",
+        "target_department": "qa"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "02b36cc8",
+      "trace_id": "31506f20-26c",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029495.4342096,
+      "end_time": 1778029495.5467136,
+      "duration_ms": 112.5040054321289,
+      "attributes": {
+        "target_department": "qa",
+        "timeout_seconds": 300,
+        "cost_budget": 1.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "unit_tester",
+          "integration_tester",
+          "perf_tester"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "977c90cd",
+      "trace_id": "31506f20-26c",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029495.5467136,
+      "end_time": 1778029495.5467136,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "970ff31d",
+      "trace_id": "31506f20-26c",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029495.5467136,
+      "end_time": 1778029495.5467136,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T21:04:55.548209"
+}

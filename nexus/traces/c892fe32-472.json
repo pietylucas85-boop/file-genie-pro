@@ -1,0 +1,68 @@
+{
+  "trace_id": "c892fe32-472",
+  "spans": [
+    {
+      "span_id": "8cdb777b",
+      "trace_id": "c892fe32-472",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029495.549212,
+      "end_time": 1778029495.549212,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Operations, execute the drive optimization migration plan. Tasks: (1) Create backup snapshots of critical directories before any changes, (2) Move AI_Models_Backup from C: to D: (Toshiba USB 3.0), (3) Move .claude worktrees from C: to F: (LITEON SSD), (4) Move old projects archive to G: (ST1000LM HDD), (5) Move Downloads folder to D: with date-based organization, (6) Consolidate duplicate Eve.olution files, (7) Delete Windows.old, temp directories, recycle bins, (8) Clean pip cache, node_modules, build artifacts, (9) Verify each file transfer completes successfully, (10) Organize final directory structure by purpose.",
+        "task_id": "defc6797-0d9f-4526-b66b-5f3d0f6e3b74",
+        "target_department": "engineering"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "146c1c94",
+      "trace_id": "c892fe32-472",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029495.549212,
+      "end_time": 1778029495.6557124,
+      "duration_ms": 106.50038719177246,
+      "attributes": {
+        "target_department": "engineering",
+        "timeout_seconds": 300,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "architect",
+          "backend_eng",
+          "frontend_eng"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "999e3f87",
+      "trace_id": "c892fe32-472",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029495.6557124,
+      "end_time": 1778029495.6557124,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "bff4efa0",
+      "trace_id": "c892fe32-472",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029495.6557124,
+      "end_time": 1778029495.6557124,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T21:04:55.658214"
+}

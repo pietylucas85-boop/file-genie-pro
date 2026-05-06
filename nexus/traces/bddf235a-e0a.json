@@ -1,0 +1,68 @@
+{
+  "trace_id": "bddf235a-e0a",
+  "spans": [
+    {
+      "span_id": "588053f8",
+      "trace_id": "bddf235a-e0a",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029051.4727733,
+      "end_time": 1778029051.4727733,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Engineering, comprehensive production upgrade for Bear Host Studio - audio-first privacy-respecting tutorial creator tool. Required: full code review, audio/video pipeline testing, bear avatar animation quality enhancement, narration sync debugging, video export optimization for YouTube, performance tuning, and production readiness verification.",
+        "task_id": "6540c56f-ea11-43c3-b79e-4af08e01a853",
+        "target_department": "sales"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "8b15eb12",
+      "trace_id": "bddf235a-e0a",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029051.4727733,
+      "end_time": 1778029051.590775,
+      "duration_ms": 118.00169944763184,
+      "attributes": {
+        "target_department": "sales",
+        "timeout_seconds": 120,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "lead_qualifier",
+          "account_mgr",
+          "deal_closer"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "c0fe67d7",
+      "trace_id": "bddf235a-e0a",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029051.590775,
+      "end_time": 1778029051.590775,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "21cc16a5",
+      "trace_id": "bddf235a-e0a",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029051.590775,
+      "end_time": 1778029051.590775,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:57:31.592275"
+}

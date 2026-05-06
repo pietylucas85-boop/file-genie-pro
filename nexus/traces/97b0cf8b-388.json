@@ -1,0 +1,68 @@
+{
+  "trace_id": "97b0cf8b-388",
+  "spans": [
+    {
+      "span_id": "45278d48",
+      "trace_id": "97b0cf8b-388",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029051.5932732,
+      "end_time": 1778029051.5932732,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "QA, comprehensive testing for Bear Host Studio: test all workflow steps (project setup, narration, visuals, voice & bear, review, export), verify privacy protection features work correctly, test across all output formats (9:16, 16:9, 1:1), validate video quality, test edge cases and error handling, and certify production readiness.",
+        "task_id": "4fede7cf-332c-401d-8fbb-ed9ad65c800d",
+        "target_department": "qa"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "d796a000",
+      "trace_id": "97b0cf8b-388",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029051.5932732,
+      "end_time": 1778029051.683775,
+      "duration_ms": 90.50178527832031,
+      "attributes": {
+        "target_department": "qa",
+        "timeout_seconds": 300,
+        "cost_budget": 1.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "unit_tester",
+          "integration_tester",
+          "perf_tester"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "75212220",
+      "trace_id": "97b0cf8b-388",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029051.683775,
+      "end_time": 1778029051.683775,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "c6c563f5",
+      "trace_id": "97b0cf8b-388",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029051.683775,
+      "end_time": 1778029051.683775,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:57:31.685272"
+}

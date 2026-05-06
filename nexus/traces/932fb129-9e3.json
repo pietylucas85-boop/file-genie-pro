@@ -1,0 +1,68 @@
+{
+  "trace_id": "932fb129-9e3",
+  "spans": [
+    {
+      "span_id": "db820075",
+      "trace_id": "932fb129-9e3",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778026821.894091,
+      "end_time": 1778026821.894591,
+      "duration_ms": 0.5002021789550781,
+      "attributes": {
+        "voice_command": "Engineering, refactor",
+        "task_id": "0014c17e-8d8b-4de9-8e34-96ebb0fced4a",
+        "target_department": "engineering"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "67b2cf2a",
+      "trace_id": "932fb129-9e3",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778026821.894591,
+      "end_time": 1778026822.0013027,
+      "duration_ms": 106.71162605285645,
+      "attributes": {
+        "target_department": "engineering",
+        "timeout_seconds": 300,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "architect",
+          "backend_eng",
+          "frontend_eng"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "d61b041d",
+      "trace_id": "932fb129-9e3",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778026822.0013027,
+      "end_time": 1778026822.0013027,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "c2a06d75",
+      "trace_id": "932fb129-9e3",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778026822.0013027,
+      "end_time": 1778026822.0013027,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:20:22.002302"
+}

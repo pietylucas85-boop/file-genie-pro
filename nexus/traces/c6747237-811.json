@@ -1,0 +1,68 @@
+{
+  "trace_id": "c6747237-811",
+  "spans": [
+    {
+      "span_id": "e7078082",
+      "trace_id": "c6747237-811",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778026707.8665092,
+      "end_time": 1778026707.8665092,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "QA, Validate the release candidate",
+        "task_id": "01c9e03b-ac93-42a9-9950-df840c51944b",
+        "target_department": "qa"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "cc96c676",
+      "trace_id": "c6747237-811",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778026707.8665092,
+      "end_time": 1778026707.9730155,
+      "duration_ms": 106.50634765625,
+      "attributes": {
+        "target_department": "qa",
+        "timeout_seconds": 300,
+        "cost_budget": 1.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "unit_tester",
+          "integration_tester",
+          "perf_tester"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "d63bdf5a",
+      "trace_id": "c6747237-811",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778026707.9730155,
+      "end_time": 1778026707.9730155,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "e2ecab79",
+      "trace_id": "c6747237-811",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778026707.9730155,
+      "end_time": 1778026707.9735157,
+      "duration_ms": 0.5002021789550781,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:18:27.974514"
+}

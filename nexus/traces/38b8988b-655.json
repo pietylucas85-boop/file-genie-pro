@@ -1,0 +1,68 @@
+{
+  "trace_id": "38b8988b-655",
+  "spans": [
+    {
+      "span_id": "6fda0bb9",
+      "trace_id": "38b8988b-655",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778026821.7750206,
+      "end_time": 1778026821.7750206,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "HR, recruit",
+        "task_id": "3b55a08d-d75c-4ef7-97b9-183c533875a9",
+        "target_department": "hr"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "abb53c89",
+      "trace_id": "38b8988b-655",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778026821.7750206,
+      "end_time": 1778026821.8925922,
+      "duration_ms": 117.57159233093262,
+      "attributes": {
+        "target_department": "hr",
+        "timeout_seconds": 120,
+        "cost_budget": 1.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "recruiter",
+          "hr_verifier",
+          "onboarding_agent"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "93d95e5c",
+      "trace_id": "38b8988b-655",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778026821.8925922,
+      "end_time": 1778026821.8925922,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "feb73b20",
+      "trace_id": "38b8988b-655",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778026821.8925922,
+      "end_time": 1778026821.8925922,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:20:21.893589"
+}

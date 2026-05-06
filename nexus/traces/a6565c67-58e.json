@@ -1,0 +1,68 @@
+{
+  "trace_id": "a6565c67-58e",
+  "spans": [
+    {
+      "span_id": "2105446d",
+      "trace_id": "a6565c67-58e",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778028824.2111542,
+      "end_time": 1778028824.2111542,
+      "duration_ms": 0.0,
+      "attributes": {
+        "voice_command": "Engineering, Fix the bug in the authentication system",
+        "task_id": "039aa4cc-8d2a-4696-95f3-744b62c8f973",
+        "target_department": "engineering"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "98b6fa67",
+      "trace_id": "a6565c67-58e",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778028824.211656,
+      "end_time": 1778028824.3181846,
+      "duration_ms": 106.52852058410645,
+      "attributes": {
+        "target_department": "engineering",
+        "timeout_seconds": 300,
+        "cost_budget": 5.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "architect",
+          "backend_eng",
+          "frontend_eng"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "242a8bc5",
+      "trace_id": "a6565c67-58e",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778028824.3181846,
+      "end_time": 1778028824.3181846,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "68b229c1",
+      "trace_id": "a6565c67-58e",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778028824.3181846,
+      "end_time": 1778028824.3181846,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:53:44.319184"
+}

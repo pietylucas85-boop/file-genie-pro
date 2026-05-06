@@ -1,0 +1,55 @@
+{
+  "protected": [
+    "C:\\Windows",
+    "C:\\Program Files",
+    "C:\\Program Files (x86)",
+    "C:\\ProgramData",
+    "C:\\$RECYCLE.BIN",
+    "C:\\System Volume Information",
+    "C:\\boot",
+    "C:\\Recovery",
+    "D:\\Windows",
+    "D:\\Program Files",
+    "D:\\Program Files (x86)",
+    "D:\\ProgramData",
+    "E:\\Windows",
+    "E:\\Program Files",
+    "E:\\Program Files (x86)",
+    "E:\\ProgramData",
+    "F:\\Windows",
+    "F:\\Program Files",
+    "F:\\Program Files (x86)",
+    "F:\\ProgramData"
+  ],
+  "critical": [
+    "C:\\Users\\*\\AppData",
+    "C:\\Users\\*\\Documents",
+    "C:\\Users\\*\\Desktop",
+    "C:\\Users\\*\\Downloads",
+    "C:\\Users\\*\\Pictures",
+    "C:\\Users\\*\\Music",
+    "C:\\Users\\*\\Videos",
+    "C:\\Users\\*\\Contacts",
+    "C:\\Users\\*\\Favorites",
+    "D:\\Users\\*\\AppData",
+    "D:\\Users\\*\\Documents",
+    "E:\\Users\\*\\AppData",
+    "E:\\Users\\*\\Documents"
+  ],
+  "systemCritical": [
+    "pagefile.sys",
+    "hiberfil.sys",
+    "ntfs.sys",
+    "drivers",
+    "System32",
+    "SysWOW64"
+  ],
+  "backupExempt": [
+    "*.tmp",
+    "*.log",
+    "*.bak",
+    "$RECYCLE.BIN",
+    "Thumbs.db",
+    "desktop.ini"
+  ]
+}

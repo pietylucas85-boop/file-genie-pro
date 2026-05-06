@@ -1,0 +1,68 @@
+{
+  "trace_id": "e9b36cb2-7b5",
+  "spans": [
+    {
+      "span_id": "378478b4",
+      "trace_id": "e9b36cb2-7b5",
+      "parent_span_id": null,
+      "operation_name": "routing",
+      "start_time": 1778029034.9723885,
+      "end_time": 1778029034.9728892,
+      "duration_ms": 0.5006790161132812,
+      "attributes": {
+        "voice_command": "HR, I need to hire a new engineer",
+        "task_id": "8a11c163-5789-4153-adae-465fd1d81210",
+        "target_department": "hr"
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "97bfb19b",
+      "trace_id": "e9b36cb2-7b5",
+      "parent_span_id": null,
+      "operation_name": "execution",
+      "start_time": 1778029034.9728892,
+      "end_time": 1778029035.0872219,
+      "duration_ms": 114.33267593383789,
+      "attributes": {
+        "target_department": "hr",
+        "timeout_seconds": 120,
+        "cost_budget": 1.0,
+        "cost_spent": 0.45,
+        "agents_executed": [
+          "recruiter",
+          "hr_verifier",
+          "onboarding_agent"
+        ]
+      },
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "2ab2e9cd",
+      "trace_id": "e9b36cb2-7b5",
+      "parent_span_id": null,
+      "operation_name": "validation",
+      "start_time": 1778029035.0872219,
+      "end_time": 1778029035.0872219,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    },
+    {
+      "span_id": "ca0149d9",
+      "trace_id": "e9b36cb2-7b5",
+      "parent_span_id": null,
+      "operation_name": "qa_checking",
+      "start_time": 1778029035.0872219,
+      "end_time": 1778029035.0872219,
+      "duration_ms": 0.0,
+      "attributes": {},
+      "events": [],
+      "status": "OK"
+    }
+  ],
+  "created_at": "2026-05-05T20:57:15.088720"
+}
