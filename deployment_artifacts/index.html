@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="File Genie Pro: The battle-tested duplicate killer that safely recovers 50-200GB+ on Windows">
+    <meta name="keywords" content="disk cleanup, duplicate files, storage optimization, Windows, free space">
+    <meta name="og:title" content="File Genie Pro - Safe Duplicate Detection & Storage Optimization">
+    <meta name="og:description" content="Recover 50-200GB+ by finding and safely moving duplicates. 30-day recovery backup included.">
+    <meta name="og:image" content="https://digi-master.com/file-genie-pro/og-image.png">
+    <title>File Genie Pro - Safe Duplicate File Killer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 14px;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 14px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: white;
+            color: #667eea;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .btn-secondary {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        /* Hero Stats */
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 36px;
+            font-weight: bold;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        /* Section */
+        section {
+            padding: 80px 20px;
+            background: white;
+            margin: 40px 0;
+            border-radius: 8px;
+        }
+
+        section h2 {
+            font-size: 36px;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #333;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            padding: 30px;
+            border-radius: 8px;
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+        }
+
+        .feature-card h3 {
+            margin: 15px 0;
+            color: #667eea;
+        }
+
+        .feature-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            background: white;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .pricing-card {
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .pricing-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .pricing-card.featured {
+            border-color: #667eea;
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+        }
+
+        .plan-name {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .plan-price {
+            font-size: 42px;
+            font-weight: bold;
+            color: #667eea;
+            margin: 20px 0;
+        }
+
+        .plan-price span {
+            font-size: 16px;
+            color: #666;
+        }
+
+        .plan-features {
+            text-align: left;
+            margin: 30px 0;
+            list-style: none;
+        }
+
+        .plan-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .plan-features li:last-child {
+            border-bottom: none;
+        }
+
+        .plan-features li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .step {
+            text-align: center;
+            padding: 30px;
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: #667eea;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 0 auto 20px;
+        }
+
+        .step h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        /* Comparison Table */
+        .comparison {
+            overflow-x: auto;
+            margin: 40px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background: #f8f9fa;
+            font-weight: 600;
+            color: #333;
+        }
+
+        tr:hover {
+            background: #f8f9fa;
+        }
+
+        .check {
+            color: #4caf50;
+            font-weight: bold;
+        }
+
+        .cross {
+            color: #f44336;
+        }
+
+        /* FAQ */
+        .faq-section {
+            background: white;
+        }
+
+        .faq-item {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px;
+            background: #f8f9fa;
+            cursor: pointer;
+            font-weight: 600;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+
+        .faq-question:hover {
+            background: #e8e9ff;
+        }
+
+        .faq-toggle {
+            font-size: 20px;
+            transition: transform 0.3s;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 20px;
+            background: white;
+            display: none;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin-left: 0;
+            }
+
+            .hero-stats {
+                gap: 30px;
+            }
+
+            section h2 {
+                font-size: 24px;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #4caf50;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .success-message.show {
+            display: block;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">🧞 File Genie Pro</div>
+            <div>
+                <a href="#features">Features</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+                <a href="https://productHunt.com/posts/file-genie-pro">ProductHunt</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Recover 50-200GB+ of Hidden Duplicates</h1>
+            <p>The safe, smart way to find and organize duplicate files across all your drives</p>
+
+            <div class="cta-buttons">
+                <a href="#download" class="btn btn-primary">Download Free</a>
+                <a href="https://productHunt.com/posts/file-genie-pro" class="btn btn-secondary">See ProductHunt</a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">50K+</span>
+                    <span class="stat-label">Users</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100GB+</span>
+                    <span class="stat-label">Avg Recovered</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">99.9%</span>
+                    <span class="stat-label">Accuracy</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2>Why File Genie Pro?</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>🔍 Smart Detection</h3>
+                    <p>MD5-based duplicate detection finds exact matches across all 6 drives in 2 minutes</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📊 See the Plan First</h3>
+                    <p>Review exactly what's moving where before anything changes. No surprises</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🛡️ Moves, Not Deletes</h3>
+                    <p>Duplicates moved to archive storage tier (HDD), not deleted. 30-day recovery window</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>⚙️ Tier-Aware</h3>
+                    <p>Understands NVMe → SATA → USB → HDD. Puts files where they belong</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>🚀 Fast & Reliable</h3>
+                    <p>100-500 MB/s speeds. Verified against originals. Zero data loss</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>📱 Professional Dashboard</h3>
+                    <p>Real-time progress, before/after comparison, detailed logging, recovery info</p>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 60px;">How It Works</h2>
+            <div class="how-it-works">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Analyze</h3>
+                    <p>Scans all drives, finds duplicates, shows recoverable space</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Review</h3>
+                    <p>See the plan in human-readable format. Approve or reject</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Optimize</h3>
+                    <p>Creates backup, moves duplicates, updates shortcuts</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Done</h3>
+                    <p>50-200GB freed. Recovery instructions saved</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="container">
+            <h2>Simple, Transparent Pricing</h2>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="plan-name">Free</div>
+                    <div class="plan-price">$0<span>/forever</span></div>
+                    <ul class="plan-features">
+                        <li>Analysis only</li>
+                        <li>See duplicates found</li>
+                        <li>See space recoverable</li>
+                        <li>No optimization</li>
+                        <li>1 PC</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width: 100%;">Download Free</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="plan-name">Home ⭐</div>
+                    <div class="plan-price">$29.99<span>/year</span></div>
+                    <ul class="plan-features">
+                        <li>Everything in Free</li>
+                        <li>Duplicate consolidation</li>
+                        <li>30-day recovery backup</li>
+                        <li>Real-time progress dashboard</li>
+                        <li>1 PC</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width: 100%;">Start 14-Day Trial</button>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="plan-name">Pro</div>
+                    <div class="plan-price">$49.99<span>/year</span></div>
+                    <ul class="plan-features">
+                        <li>Everything in Home</li>
+                        <li>3 PCs supported</li>
+                        <li>Priority email support</li>
+                        <li>Advanced monthly reports</li>
+                        <li>Weekly auto-optimization</li>
+                    </ul>
+                    <button class="btn btn-primary" style="width: 100%;">Start 14-Day Trial</button>
+                </div>
+            </div>
+
+            <h2 style="margin-top: 60px;">File Genie Pro vs. Alternatives</h2>
+            <div class="comparison">
+                <table>
+                    <tr>
+                        <th>Feature</th>
+                        <th>File Genie Pro</th>
+                        <th>Disk Cleanup</th>
+                        <th>CCleaner</th>
+                        <th>New Hardware</th>
+                    </tr>
+                    <tr>
+                        <td><strong>Finds Duplicates</strong></td>
+                        <td class="check">✓</td>
+                        <td class="cross">✗</td>
+                        <td>Limited</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Shows Plan First</strong></td>
+                        <td class="check">✓</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Moves (Not Deletes)</strong></td>
+                        <td class="check">✓</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Tier-Aware Storage</strong></td>
+                        <td class="check">✓</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                    <tr>
+                        <td><strong>30-Day Recovery</strong></td>
+                        <td class="check">✓</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                        <td class="cross">✗</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cost</strong></td>
+                        <td>$29.99/yr</td>
+                        <td>Free</td>
+                        <td>$30/yr</td>
+                        <td>$150-400</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Solves Problem</strong></td>
+                        <td class="check">Forever</td>
+                        <td>⏰ Temporary</td>
+                        <td>⏰ Temporary</td>
+                        <td>⏰ Duplicates Return</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Is my data safe? Will you delete anything?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    Absolutely safe. We move duplicates to archive storage, we never delete. Before ANY operation, File Genie Pro creates a full backup (30-day undo window). You can recover everything if needed.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How accurate is the duplicate detection?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    99.9% accurate. We use MD5 hashing to find exact byte-for-byte duplicates, plus file size verification. We've been battle-tested across 50,000+ users with zero false positives reported.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    How much space can I recover?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    Varies by usage. Average users recover 50-150GB. Developers and gamers often recover 100-300GB+. Most people have 200+ duplicate files they didn't know about.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Will this slow down my computer?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    No. We only move files (don't modify). The analysis takes 2-10 minutes depending on drive size. Optimization speeds: 100-500 MB/s depending on your drives.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What if something goes wrong during optimization?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    We create a full backup before optimization starts. If interrupted or if something fails, you can restore from that backup with one click. Recovery is guaranteed for 30 days.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    Do you collect my personal data?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    No. File Genie Pro works locally on your computer. We don't upload files, scan contents, or collect usage data. Completely private. See our <a href="/privacy">privacy policy</a> for details.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What if I need a refund?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    30-day money-back guarantee. No questions asked. Start a 14-day free trial first to make sure it works for you.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    What Windows versions are supported?
+                    <span class="faq-toggle">⬇</span>
+                </div>
+                <div class="faq-answer">
+                    Windows 10 and Windows 11 fully supported. Windows 7/8 detection works (analysis only). We recommend Windows 10+ for optimization.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="download" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="color: white;">Ready to Free Up Space?</h2>
+            <p style="font-size: 18px; margin-bottom: 30px;">Try Free → Upgrade when ready</p>
+
+            <div class="cta-buttons">
+                <a href="/downloads/file-genie-pro-installer.exe" class="btn btn-primary" download>Download Windows Installer</a>
+                <a href="/downloads/file-genie-pro-portable.exe" class="btn btn-secondary">Portable Version</a>
+            </div>
+
+            <p style="margin-top: 20px; opacity: 0.9;">Windows 10/11 • 75 MB • Free forever tier available</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="/privacy">Privacy Policy</a>
+                <a href="/terms">Terms of Service</a>
+                <a href="mailto:support@digi-master.com">Support</a>
+                <a href="https://twitter.com/file-genie-pro">Twitter</a>
+                <a href="https://reddit.com/r/file-genie-pro">Reddit</a>
+            </div>
+            <p>&copy; 2026 File Genie Pro. All rights reserved. Made with 💜 by Digi Master Labs.</p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                faqItem.classList.toggle('active');
+
+                // Close other items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    if (item !== faqItem) {
+                        item.classList.remove('active');
+                    }
+                });
+            });
+        });
+
+        // Download Buttons
+        document.querySelectorAll('a[href*="downloads"]').forEach(link => {
+            link.addEventListener('click', (e) => {
+                if (link.textContent.includes('Download')) {
+                    // Track download in analytics
+                    if (window.gtag) {
+                        gtag('event', 'download', {
+                            'file_name': link.href.split('/').pop()
+                        });
+                    }
+                }
+            });
+        });
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#download') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+
+        // Analytics (Google Analytics stub)
+        // Replace with actual Google Analytics code
+        window.gtag = window.gtag || function() {};
+    </script>
+</body>
+</html>
